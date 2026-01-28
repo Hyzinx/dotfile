@@ -1,0 +1,9 @@
+2026-01-20 16:10:12 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_tree
+2026-01-20 16:10:12 [DEBUG] Resource server started on port 8828
+2026-01-20 16:10:13 [ INFO] [Query Result] Restoring query result with state: undefined
+2026-01-20 16:10:13 [ INFO] [Query Result] No valid state found, disposing panel
+2026-01-20 18:08:32 [DEBUG] Creating PostgreSQL connection for 1768914485673/postgres_tree
+2026-01-20 18:08:32 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_tree
+2026-01-20 18:14:12 [DEBUG] Connection 1768914485673/postgres_tree idle for 340s, closing...
+2026-01-20 18:14:12 [DEBUG] Closing connection 1768914485673/postgres_tree
+2026-01-20 18:46:57 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_tree

@@ -1,0 +1,2 @@
+PORT = 3000
+DATABASE_URL="postgresql://hyzin:3404@localhost:5432/hyzinpost"

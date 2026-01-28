@@ -1,0 +1,14 @@
+{
+  "environment": {
+    "executable": "/home/hyzin/Hyzin/code/preSecurity/Limbo/EclassHacker/EclassEnvironment/bin/python",
+    "prefix": "/home/hyzin/Hyzin/code/preSecurity/Limbo/EclassHacker/EclassEnvironment",
+    "version": "3.13.11.final.0",
+    "is64Bit": true,
+    "symlinks": [
+      "/home/hyzin/Hyzin/code/preSecurity/Limbo/EclassHacker/EclassEnvironment/bin/python",
+      "/home/hyzin/Hyzin/code/preSecurity/Limbo/EclassHacker/EclassEnvironment/bin/python3",
+      "/home/hyzin/Hyzin/code/preSecurity/Limbo/EclassHacker/EclassEnvironment/bin/python3.13"
+    ]
+  },
+  "symlinks": []
+}

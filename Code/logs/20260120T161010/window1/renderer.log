@@ -1,0 +1,18 @@
+2026-01-20 16:10:11.242 [info] Started local extension host with pid 57696.
+2026-01-20 16:10:13.049 [error] Error: OverlayWebview has been disposed
+    at get container (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4167:25284)
+    at oV.hb (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:548:33001)
+    at oV.setInput (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:548:32852)
+    at async LQe.S (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:707:58504)
+    at async LQe.L (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:707:57064)
+    at async LQe.openEditor (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:707:56146)
+    at async vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:819:23355
+2026-01-20 16:10:13.058 [error] [sidthesloth.html5-boilerplate]: Unknown language in `contributes.html5-boilerplate.language`. Provided value: njk
+2026-01-20 16:10:13.059 [error] [sidthesloth.html5-boilerplate]: Unknown language in `contributes.html5-boilerplate.language`. Provided value: django-html
+2026-01-20 16:10:13.260 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-20 16:10:13.355 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-20 16:10:15.805 [info] [perf] Render performance baseline is 18ms
+2026-01-20 16:16:29.564 [error] spawn truecolor ENOENT: Error: spawn truecolor ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+    at onErrorNT (node:internal/child_process:483:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)

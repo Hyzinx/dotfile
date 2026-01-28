@@ -1,0 +1,17 @@
+CREATE TABLE "User"(
+    User_Id INT GENERATED ALWAYS AS IDENTITY,
+    FirstName VARCHAR(30) NOT NULL,
+    LastName VARCHAR(30) NOT NULL,
+    UserName VARCHAR(30) NOT NULL UNIQUE,
+    Email VARCHAR(100) NOT NULL UNIQUE,
+    HashPassword VARCHAR(200) NOT NULL,
+    UserAvatareUrl VARCHAR(400),
+    UserSummary VARCHAR(1500),
+    UserState BOOLEAN DEFAULT false,
+    UserGithubUrl VARCHAR(400),
+    UserXUrl VARCHAR(400),
+    UserLinkedInUrl VARCHAR(400),
+    UserManagment_Id INT,
+    FOREIGN KEY(UserManagment_Id) REFERENCES "User"(User_Id),
+    PRIMARY KEY(User_Id)
+);

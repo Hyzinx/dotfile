@@ -1,0 +1,17 @@
+2026-01-20 15:11:49.375 [info] Started local extension host with pid 47868.
+2026-01-20 15:11:50.062 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-20 15:11:50.402 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-20 15:11:50.436 [error] [sidthesloth.html5-boilerplate]: Unknown language in `contributes.html5-boilerplate.language`. Provided value: njk
+2026-01-20 15:11:50.436 [error] [sidthesloth.html5-boilerplate]: Unknown language in `contributes.html5-boilerplate.language`. Provided value: django-html
+2026-01-20 15:11:52.097 [info] [perf] Render performance baseline is 18ms
+2026-01-20 15:35:22.305 [error] TreeError [DebugRepl] Tree input not set: Error: TreeError [DebugRepl] Tree input not set
+    at Kp.C (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:439:29377)
+    at Kp.updateChildren (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:439:29158)
+    at Nce.value (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:2661:33701)
+    at D.C (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:29:2349)
+    at D (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:29:2419)
+    at D.fire (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:29:2637)
+    at MTe.setVisible (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:584:2730)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:606:13950
+    at Array.map (<anonymous>)
+    at _u.setVisible (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:606:13941)

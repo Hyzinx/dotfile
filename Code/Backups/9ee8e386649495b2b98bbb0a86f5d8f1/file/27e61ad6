@@ -1,0 +1,8 @@
+file:///home/hyzin/Hyzin/code/learn/dart/calculator/main.dart {"mtime":1769411855925,"ctime":1769408915213,"size":1358,"etag":"3fgjop3fd1cp","orphaned":false,"typeId":""}
+import 'dart:io';
+
+int
+
+void main() {
+  // CalculatorOprtaion();
+}

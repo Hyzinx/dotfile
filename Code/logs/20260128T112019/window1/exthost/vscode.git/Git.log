@@ -1,0 +1,36 @@
+2026-01-28 11:20:22.374 [info] [main] Log level: Info
+2026-01-28 11:20:22.374 [info] [main] Validating found git in: "git"
+2026-01-28 11:20:22.374 [info] [main] Using git "2.52.0" from "git"
+2026-01-28 11:20:22.374 [info] [Model][doInitialScan] Initial repository scan started
+2026-01-28 11:20:22.374 [info] > git rev-parse --show-toplevel [27ms]
+2026-01-28 11:20:22.374 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [30ms]
+2026-01-28 11:20:22.374 [info] [Model][openRepository] Opened repository (path): /home/hyzin/Hyzin/code/learn/dart
+2026-01-28 11:20:22.374 [info] [Model][openRepository] Opened repository (real path): /home/hyzin/Hyzin/code/learn/dart
+2026-01-28 11:20:22.374 [info] [Model][openRepository] Opened repository (kind): repository
+2026-01-28 11:20:22.374 [info] > git rev-parse --show-toplevel [494ms]
+2026-01-28 11:20:22.374 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-01-28 11:20:22.374 [info] > git config --get commit.template [502ms]
+2026-01-28 11:20:22.392 [info] > git check-ignore -v -z --stdin [13ms]
+2026-01-28 11:20:22.394 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [20ms]
+2026-01-28 11:20:22.410 [info] > git show --textconv :basics/main.dart [5ms]
+2026-01-28 11:20:22.417 [info] > git ls-files --stage -- basics/main.dart [9ms]
+2026-01-28 11:20:22.445 [info] > git status -z -uall [20ms]
+2026-01-28 11:20:22.446 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [16ms]
+2026-01-28 11:20:22.456 [info] > git cat-file -s 71d63842fc8efd43302a758619c5972950d681b8 [35ms]
+2026-01-28 11:20:22.475 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [21ms]
+2026-01-28 11:20:22.485 [info] > git config --get --local branch.master.vscode-merge-base [5ms]
+2026-01-28 11:20:22.485 [warning] [Git][config] git config failed: Failed to execute git
+2026-01-28 11:20:22.488 [info] > git config --get commit.template [27ms]
+2026-01-28 11:20:22.491 [info] > git reflog master --grep-reflog=branch: Created from *. [3ms]
+2026-01-28 11:20:22.503 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [8ms]
+2026-01-28 11:20:22.503 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-01-28 11:20:22.503 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-01-28 11:20:22.507 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-01-28 11:20:22.509 [info] > git merge-base refs/heads/master refs/remotes/origin/master [3ms]
+2026-01-28 11:20:22.522 [info] > git check-ignore -v -z --stdin [6ms]
+2026-01-28 11:20:22.523 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% 1bf601d7de047546ab83add136e86f2823505ee7...refs/remotes/origin/master -- [11ms]
+2026-01-28 11:20:22.532 [info] > git status -z -uall [5ms]
+2026-01-28 11:20:22.532 [info] > git blame --root --incremental 1bf601d7de047546ab83add136e86f2823505ee7 -- basics/main.dart [10ms]
+2026-01-28 11:20:22.535 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-01-28 11:20:22.801 [info] > git check-ignore -v -z --stdin [1ms]
+2026-01-28 11:20:22.846 [info] > git check-ignore -v -z --stdin [1ms]

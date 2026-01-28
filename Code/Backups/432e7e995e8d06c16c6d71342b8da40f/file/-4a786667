@@ -1,0 +1,5 @@
+file:///home/hyzin/Hyzin/code/learn/dart/basics/main.dart {"mtime":1769606024458,"ctime":1769407310438,"size":111,"etag":"3fh09bck33i","orphaned":false,"typeId":""}
+String playerName(String? name) => name != null ? name : 'Guest';
+void main() {
+
+}

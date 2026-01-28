@@ -1,0 +1,1886 @@
+[1768914710026] INFO  (ext): SQLTools is starting
+[1768914710028] INFO  (ext): initializing language client...
+[1768914710030] INFO  (ext): Registering client for languages [{"scheme":"sqltools"},{"language":"sql","scheme":"untitled"},{"language":"sql","scheme":"file"},{"language":"sql","scheme":"sqltools"}]
+    ns: "lc"
+[1768914710035] INFO  (ext): loading plugins...
+[1768914710035] INFO  (ext): registering Formatter Plugin.
+    plugin: {
+      "name": "Formatter Plugin"
+    }
+[1768914710036] INFO  (ext): registering Connection Manager Plugin.
+    plugin: {
+      "name": "Connection Manager Plugin"
+    }
+[1768914710036] INFO  (ext): registering CodeLens Plugin.
+    plugin: {
+      "name": "CodeLens Plugin",
+      "registeredLanguages": []
+    }
+[1768914710037] INFO  (ext): registering Dependency Manager Plugin.
+    plugin: {
+      "name": "Dependency Manager Plugin",
+      "installingDrivers": []
+    }
+[1768914710039] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1768914710039] INFO  (ext): registering History Manager Plugin.
+    plugin: {
+      "name": "History Manager Plugin"
+    }
+[1768914710040] INFO  (ext): registering Bookmarks Manager Plugin.
+    plugin: {
+      "name": "Bookmarks Manager Plugin"
+    }
+[1768914710040] INFO  (ext): registering Authentication Provider Plugin.
+    plugin: {
+      "name": "Authentication Provider Plugin",
+      "isRegistered": false
+    }
+[1768914710040] INFO  (ext): registering Object Drop-in Provider (plugin).
+    plugin: {
+      "type": "plugin",
+      "name": "Object Drop-in Provider",
+      "isRegistered": false
+    }
+[1768914710042] INFO  (ext): SQLTools activation completed. 15.1502 ms
+[1768914710042] INFO  (ext): Formatter Plugin registered!
+[1768914710042] INFO  (ext): CodeLens Plugin registered!
+[1768914710042] INFO  (ext): Dependency Manager Plugin registered!
+[1768914710042] INFO  (ext): Connection Manager Plugin registered!
+[1768914710042] INFO  (ext): History Manager Plugin registered!
+[1768914710042] INFO  (ext): Bookmarks Manager Plugin registered!
+[1768914710042] INFO  (ext): Authentication Provider Plugin registered!
+[1768914710042] INFO  (ext): Object Drop-in Provider (plugin) registered!
+[1768914710139] INFO  (ext): registering PostgreSQL/Cockroach Plugin (driver).
+    plugin: {
+      "extensionId": "mtxr.sqltools-driver-pg",
+      "name": "PostgreSQL/Cockroach Plugin",
+      "type": "driver"
+    }
+[1768914710223] INFO  (ls): SQLTools Server started!
+===============================
+Using node runtime?: no
+ExecPath: /opt/visual-studio-code/code 
+===============================
+[1768914710240] INFO  (ext): LanguageClient ready
+    ns: "lc"
+[1768914710239] INFO  (ls): Initialized with node version:v22.21.1
+[1768914710242] INFO  (ls): REQUEST RECEIVED => ls/RegisterPlugin
+[1768914710242] INFO  (ls): request to register plugin: "/home/hyzin/.vscode/extensions/mtxr.sqltools-driver-pg-0.5.7/out/ls/plugin.js"
+[1768914710304] INFO  (ls): Driver postgresql registered!
+    place: "driver-map"
+    ns: "ls-context"
+[1768914710304] INFO  (ls): Driver aws redshift registered!
+    place: "driver-map"
+    ns: "ls-context"
+[1768914710304] INFO  (ls): Driver cockroachdb registered!
+    place: "driver-map"
+    ns: "ls-context"
+[1768914710304] INFO  (ext): PostgreSQL/Cockroach Plugin (driver) registered!
+[1768914711306] INFO  (ext): EXECUTING COMMAND => sqltools.refreshTree
+[1768914711306] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1768914711486] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1768914712039] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1768914728850] INFO  (ls): completion requested {"line":0,"character":1}
+    ns: "intellisense"
+[1768914728861] INFO  (ls): no active connection completions count: 2
+    ns: "intellisense"
+[1768914730821] INFO  (ls): completion requested {"line":0,"character":4}
+    ns: "intellisense"
+[1768914730822] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914731838] INFO  (ls): completion requested {"line":0,"character":1}
+    ns: "intellisense"
+[1768914731838] INFO  (ls): no active connection completions count: 2
+    ns: "intellisense"
+[1768914732388] INFO  (ls): completion requested {"line":0,"character":4}
+    ns: "intellisense"
+[1768914732389] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914736008] INFO  (ls): completion requested {"line":0,"character":7}
+    ns: "intellisense"
+[1768914736008] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914736375] INFO  (ls): completion requested {"line":0,"character":8}
+    ns: "intellisense"
+[1768914736375] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914736647] INFO  (ls): completion requested {"line":0,"character":9}
+    ns: "intellisense"
+[1768914736648] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914737136] INFO  (ls): completion requested {"line":0,"character":10}
+    ns: "intellisense"
+[1768914737137] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914737276] INFO  (ls): completion requested {"line":0,"character":11}
+    ns: "intellisense"
+[1768914737277] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914738021] INFO  (ls): completion requested {"line":0,"character":10}
+    ns: "intellisense"
+[1768914738021] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914738275] INFO  (ls): completion requested {"line":0,"character":11}
+    ns: "intellisense"
+[1768914738276] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914738426] INFO  (ls): completion requested {"line":0,"character":12}
+    ns: "intellisense"
+[1768914738426] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914738623] INFO  (ls): completion requested {"line":0,"character":13}
+    ns: "intellisense"
+[1768914738624] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914752400] INFO  (ext): EXECUTING COMMAND => sqltools.setSelection
+[1768914753109] INFO  (ext): EXECUTING COMMAND => sqltools.setSelection
+[1768914757355] INFO  (ls): completion requested {"line":0,"character":1}
+    ns: "intellisense"
+[1768914757355] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768914758248] INFO  (ls): completion requested {"line":0,"character":7}
+    ns: "intellisense"
+[1768914758248] INFO  (ls): no active connection completions count: 5
+    ns: "intellisense"
+[1768914759212] INFO  (ls): completion requested {"line":0,"character":13}
+    ns: "intellisense"
+[1768914759212] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768914773150] INFO  (ls): completion requested {"line":0,"character":14}
+    ns: "intellisense"
+[1768914773150] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914779321] INFO  (ls): completion requested {"line":0,"character":18}
+    ns: "intellisense"
+[1768914779322] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914790653] INFO  (ls): completion requested {"line":1,"character":5}
+    ns: "intellisense"
+[1768914790653] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768914792941] INFO  (ls): completion requested {"line":1,"character":12}
+    ns: "intellisense"
+[1768914792942] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915116718] INFO  (ls): completion requested {"line":1,"character":13}
+    ns: "intellisense"
+[1768915116719] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915118708] INFO  (ls): completion requested {"line":1,"character":13}
+    ns: "intellisense"
+[1768915118709] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915121918] INFO  (ls): completion requested {"line":1,"character":19}
+    ns: "intellisense"
+[1768915121919] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915137447] INFO  (ls): completion requested {"line":1,"character":27}
+    ns: "intellisense"
+[1768915137448] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915152868] INFO  (ls): completion requested {"line":2,"character":5}
+    ns: "intellisense"
+[1768915152868] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915153267] INFO  (ls): completion requested {"line":2,"character":7}
+    ns: "intellisense"
+[1768915153268] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915155067] INFO  (ls): completion requested {"line":2,"character":5}
+    ns: "intellisense"
+[1768915155068] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915155549] INFO  (ls): completion requested {"line":2,"character":8}
+    ns: "intellisense"
+[1768915155550] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915155717] INFO  (ls): completion requested {"line":2,"character":9}
+    ns: "intellisense"
+[1768915155718] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915156036] INFO  (ls): completion requested {"line":2,"character":10}
+    ns: "intellisense"
+[1768915156037] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915156169] INFO  (ls): completion requested {"line":2,"character":11}
+    ns: "intellisense"
+[1768915156170] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915156368] INFO  (ls): completion requested {"line":2,"character":12}
+    ns: "intellisense"
+[1768915156369] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915156447] INFO  (ls): completion requested {"line":2,"character":13}
+    ns: "intellisense"
+[1768915156448] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915156696] INFO  (ls): completion requested {"line":2,"character":14}
+    ns: "intellisense"
+[1768915156696] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915158078] INFO  (ls): completion requested {"line":2,"character":16}
+    ns: "intellisense"
+[1768915158078] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915158317] INFO  (ls): completion requested {"line":2,"character":17}
+    ns: "intellisense"
+[1768915158318] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915158516] INFO  (ls): completion requested {"line":2,"character":18}
+    ns: "intellisense"
+[1768915158516] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915159516] INFO  (ls): completion requested {"line":2,"character":15}
+    ns: "intellisense"
+[1768915159516] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915162037] INFO  (ls): completion requested {"line":2,"character":22}
+    ns: "intellisense"
+[1768915162038] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915165987] INFO  (ls): completion requested {"line":2,"character":26}
+    ns: "intellisense"
+[1768915165988] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915167236] INFO  (ls): completion requested {"line":2,"character":30}
+    ns: "intellisense"
+[1768915167237] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915170597] INFO  (ls): completion requested {"line":3,"character":5}
+    ns: "intellisense"
+[1768915170598] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915170736] INFO  (ls): completion requested {"line":3,"character":6}
+    ns: "intellisense"
+[1768915170737] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915170977] INFO  (ls): completion requested {"line":3,"character":7}
+    ns: "intellisense"
+[1768915170978] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915171288] INFO  (ls): completion requested {"line":3,"character":8}
+    ns: "intellisense"
+[1768915171289] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915172198] INFO  (ls): completion requested {"line":3,"character":5}
+    ns: "intellisense"
+[1768915172199] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915172396] INFO  (ls): completion requested {"line":3,"character":6}
+    ns: "intellisense"
+[1768915172398] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915172635] INFO  (ls): completion requested {"line":3,"character":7}
+    ns: "intellisense"
+[1768915172636] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915172916] INFO  (ls): completion requested {"line":3,"character":8}
+    ns: "intellisense"
+[1768915172917] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915173225] INFO  (ls): completion requested {"line":3,"character":9}
+    ns: "intellisense"
+[1768915173226] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915173386] INFO  (ls): completion requested {"line":3,"character":10}
+    ns: "intellisense"
+[1768915173387] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915173596] INFO  (ls): completion requested {"line":3,"character":11}
+    ns: "intellisense"
+[1768915173596] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915173786] INFO  (ls): completion requested {"line":3,"character":12}
+    ns: "intellisense"
+[1768915173787] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915177126] INFO  (ls): completion requested {"line":3,"character":13}
+    ns: "intellisense"
+[1768915177126] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915179515] INFO  (ls): completion requested {"line":3,"character":21}
+    ns: "intellisense"
+[1768915179516] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915181566] INFO  (ls): completion requested {"line":3,"character":25}
+    ns: "intellisense"
+[1768915181567] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915182376] INFO  (ls): completion requested {"line":3,"character":29}
+    ns: "intellisense"
+[1768915182378] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915188156] INFO  (ls): completion requested {"line":4,"character":5}
+    ns: "intellisense"
+[1768915188157] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915190095] INFO  (ls): completion requested {"line":4,"character":5}
+    ns: "intellisense"
+[1768915190096] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915190797] INFO  (ls): completion requested {"line":4,"character":7}
+    ns: "intellisense"
+[1768915190798] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915191456] INFO  (ls): completion requested {"line":4,"character":8}
+    ns: "intellisense"
+[1768915191457] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915191736] INFO  (ls): completion requested {"line":4,"character":9}
+    ns: "intellisense"
+[1768915191737] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915200475] INFO  (ls): completion requested {"line":4,"character":5}
+    ns: "intellisense"
+[1768915200476] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915201956] INFO  (ls): completion requested {"line":4,"character":5}
+    ns: "intellisense"
+[1768915201957] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915202785] INFO  (ls): completion requested {"line":4,"character":9}
+    ns: "intellisense"
+[1768915202786] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915202965] INFO  (ls): completion requested {"line":4,"character":10}
+    ns: "intellisense"
+[1768915202967] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915203165] INFO  (ls): completion requested {"line":4,"character":11}
+    ns: "intellisense"
+[1768915203166] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915203255] INFO  (ls): completion requested {"line":4,"character":12}
+    ns: "intellisense"
+[1768915203256] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915204075] INFO  (ls): completion requested {"line":4,"character":13}
+    ns: "intellisense"
+[1768915204077] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915205645] INFO  (ls): completion requested {"line":4,"character":21}
+    ns: "intellisense"
+[1768915205646] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915207566] INFO  (ls): completion requested {"line":4,"character":25}
+    ns: "intellisense"
+[1768915207567] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915209345] INFO  (ls): completion requested {"line":4,"character":26}
+    ns: "intellisense"
+[1768915209346] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915209765] INFO  (ls): completion requested {"line":4,"character":29}
+    ns: "intellisense"
+[1768915209767] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915210736] INFO  (ls): completion requested {"line":4,"character":34}
+    ns: "intellisense"
+[1768915210737] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915214214] INFO  (ls): completion requested {"line":5,"character":5}
+    ns: "intellisense"
+[1768915214215] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915215115] INFO  (ls): completion requested {"line":5,"character":6}
+    ns: "intellisense"
+[1768915215116] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915215264] INFO  (ls): completion requested {"line":5,"character":7}
+    ns: "intellisense"
+[1768915215266] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915215414] INFO  (ls): completion requested {"line":5,"character":8}
+    ns: "intellisense"
+[1768915215416] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915215536] INFO  (ls): completion requested {"line":5,"character":9}
+    ns: "intellisense"
+[1768915215537] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915217895] INFO  (ls): completion requested {"line":5,"character":10}
+    ns: "intellisense"
+[1768915217897] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915221305] INFO  (ls): completion requested {"line":5,"character":18}
+    ns: "intellisense"
+[1768915221306] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915223154] INFO  (ls): completion requested {"line":5,"character":23}
+    ns: "intellisense"
+[1768915223155] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915224417] INFO  (ls): completion requested {"line":5,"character":27}
+    ns: "intellisense"
+[1768915224418] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915225565] INFO  (ls): completion requested {"line":5,"character":32}
+    ns: "intellisense"
+[1768915225567] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915230996] INFO  (ls): completion requested {"line":6,"character":5}
+    ns: "intellisense"
+[1768915230997] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915231273] INFO  (ls): completion requested {"line":6,"character":6}
+    ns: "intellisense"
+[1768915231275] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915232295] INFO  (ls): completion requested {"line":6,"character":7}
+    ns: "intellisense"
+[1768915232297] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915232453] INFO  (ls): completion requested {"line":6,"character":8}
+    ns: "intellisense"
+[1768915232455] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915233615] INFO  (ls): completion requested {"line":6,"character":9}
+    ns: "intellisense"
+[1768915233616] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915234173] INFO  (ls): completion requested {"line":6,"character":10}
+    ns: "intellisense"
+[1768915234174] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915234653] INFO  (ls): completion requested {"line":6,"character":11}
+    ns: "intellisense"
+[1768915234655] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915234883] INFO  (ls): completion requested {"line":6,"character":12}
+    ns: "intellisense"
+[1768915234884] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915235103] INFO  (ls): completion requested {"line":6,"character":13}
+    ns: "intellisense"
+[1768915235105] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915235253] INFO  (ls): completion requested {"line":6,"character":14}
+    ns: "intellisense"
+[1768915235255] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915235383] INFO  (ls): completion requested {"line":6,"character":15}
+    ns: "intellisense"
+[1768915235384] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915235545] INFO  (ls): completion requested {"line":6,"character":16}
+    ns: "intellisense"
+[1768915235547] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915264584] INFO  (ls): completion requested {"line":6,"character":17}
+    ns: "intellisense"
+[1768915264586] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915267335] INFO  (ls): completion requested {"line":6,"character":18}
+    ns: "intellisense"
+[1768915267336] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915268089] INFO  (ls): completion requested {"line":6,"character":22}
+    ns: "intellisense"
+[1768915268090] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915268215] INFO  (ls): completion requested {"line":6,"character":23}
+    ns: "intellisense"
+[1768915268216] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915269446] INFO  (ls): completion requested {"line":6,"character":18}
+    ns: "intellisense"
+[1768915269447] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915271776] INFO  (ls): completion requested {"line":6,"character":25}
+    ns: "intellisense"
+[1768915271778] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915276366] INFO  (ls): completion requested {"line":6,"character":30}
+    ns: "intellisense"
+[1768915276368] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915277237] INFO  (ls): completion requested {"line":6,"character":34}
+    ns: "intellisense"
+[1768915277239] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915292668] INFO  (ls): completion requested {"line":7,"character":5}
+    ns: "intellisense"
+[1768915292670] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915294198] INFO  (ls): completion requested {"line":7,"character":9}
+    ns: "intellisense"
+[1768915294199] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915294488] INFO  (ls): completion requested {"line":7,"character":10}
+    ns: "intellisense"
+[1768915294490] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915297789] INFO  (ls): completion requested {"line":7,"character":10}
+    ns: "intellisense"
+[1768915297791] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915298057] INFO  (ls): completion requested {"line":7,"character":11}
+    ns: "intellisense"
+[1768915298058] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915298238] INFO  (ls): completion requested {"line":7,"character":12}
+    ns: "intellisense"
+[1768915298240] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915300309] INFO  (ls): completion requested {"line":7,"character":13}
+    ns: "intellisense"
+[1768915300311] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915300659] INFO  (ls): completion requested {"line":7,"character":14}
+    ns: "intellisense"
+[1768915300660] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915300778] INFO  (ls): completion requested {"line":7,"character":15}
+    ns: "intellisense"
+[1768915300779] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915330192] INFO  (ls): completion requested {"line":7,"character":16}
+    ns: "intellisense"
+[1768915330193] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915334012] INFO  (ls): completion requested {"line":7,"character":24}
+    ns: "intellisense"
+[1768915334013] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915334884] INFO  (ls): completion requested {"line":7,"character":25}
+    ns: "intellisense"
+[1768915334885] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915334964] INFO  (ls): completion requested {"line":7,"character":26}
+    ns: "intellisense"
+[1768915334966] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915336292] INFO  (ls): completion requested {"line":7,"character":25}
+    ns: "intellisense"
+[1768915336294] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915407320] INFO  (ls): completion requested {"line":8,"character":5}
+    ns: "intellisense"
+[1768915407322] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915408270] INFO  (ls): completion requested {"line":8,"character":9}
+    ns: "intellisense"
+[1768915408271] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915408630] INFO  (ls): completion requested {"line":8,"character":10}
+    ns: "intellisense"
+[1768915408632] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915409120] INFO  (ls): completion requested {"line":8,"character":11}
+    ns: "intellisense"
+[1768915409122] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915409359] INFO  (ls): completion requested {"line":8,"character":12}
+    ns: "intellisense"
+[1768915409361] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915410070] INFO  (ls): completion requested {"line":8,"character":13}
+    ns: "intellisense"
+[1768915410071] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915434803] INFO  (ls): completion requested {"line":8,"character":14}
+    ns: "intellisense"
+[1768915434805] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915459514] INFO  (ls): completion requested {"line":8,"character":21}
+    ns: "intellisense"
+[1768915459516] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915459974] INFO  (ls): completion requested {"line":8,"character":21}
+    ns: "intellisense"
+[1768915459976] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915460205] INFO  (ls): completion requested {"line":8,"character":22}
+    ns: "intellisense"
+[1768915460207] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915464983] INFO  (ls): completion requested {"line":8,"character":22}
+    ns: "intellisense"
+[1768915464984] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915465623] INFO  (ls): completion requested {"line":8,"character":21}
+    ns: "intellisense"
+[1768915465625] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915472415] INFO  (ls): completion requested {"line":8,"character":22}
+    ns: "intellisense"
+[1768915472418] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915475075] INFO  (ls): completion requested {"line":8,"character":30}
+    ns: "intellisense"
+[1768915475076] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915476366] INFO  (ls): completion requested {"line":8,"character":31}
+    ns: "intellisense"
+[1768915476368] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915511887] INFO  (ls): completion requested {"line":7,"character":5}
+    ns: "intellisense"
+[1768915511889] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915512198] INFO  (ls): completion requested {"line":7,"character":6}
+    ns: "intellisense"
+[1768915512199] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915512459] INFO  (ls): completion requested {"line":7,"character":7}
+    ns: "intellisense"
+[1768915512461] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915513610] INFO  (ls): completion requested {"line":7,"character":5}
+    ns: "intellisense"
+[1768915513612] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915514670] INFO  (ls): completion requested {"line":7,"character":9}
+    ns: "intellisense"
+[1768915514672] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915514998] INFO  (ls): completion requested {"line":7,"character":10}
+    ns: "intellisense"
+[1768915514999] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915515208] INFO  (ls): completion requested {"line":7,"character":11}
+    ns: "intellisense"
+[1768915515210] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915515617] INFO  (ls): completion requested {"line":7,"character":12}
+    ns: "intellisense"
+[1768915515620] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915516168] INFO  (ls): completion requested {"line":7,"character":13}
+    ns: "intellisense"
+[1768915516170] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915516509] INFO  (ls): completion requested {"line":7,"character":14}
+    ns: "intellisense"
+[1768915516511] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915516620] INFO  (ls): completion requested {"line":7,"character":15}
+    ns: "intellisense"
+[1768915516622] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915517659] INFO  (ls): completion requested {"line":7,"character":16}
+    ns: "intellisense"
+[1768915517661] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915520347] INFO  (ls): completion requested {"line":7,"character":15}
+    ns: "intellisense"
+[1768915520349] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915523259] INFO  (ls): completion requested {"line":7,"character":16}
+    ns: "intellisense"
+[1768915523260] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915523589] INFO  (ls): completion requested {"line":7,"character":17}
+    ns: "intellisense"
+[1768915523591] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915523729] INFO  (ls): completion requested {"line":7,"character":18}
+    ns: "intellisense"
+[1768915523731] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915524179] INFO  (ls): completion requested {"line":7,"character":19}
+    ns: "intellisense"
+[1768915524181] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915526489] INFO  (ls): completion requested {"line":7,"character":27}
+    ns: "intellisense"
+[1768915526491] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915531839] INFO  (ls): completion requested {"line":7,"character":32}
+    ns: "intellisense"
+[1768915531841] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915533849] INFO  (ls): completion requested {"line":7,"character":36}
+    ns: "intellisense"
+[1768915533851] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915546990] INFO  (ls): completion requested {"line":10,"character":5}
+    ns: "intellisense"
+[1768915546991] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915548210] INFO  (ls): completion requested {"line":10,"character":9}
+    ns: "intellisense"
+[1768915548212] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915548450] INFO  (ls): completion requested {"line":10,"character":10}
+    ns: "intellisense"
+[1768915548452] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915548521] INFO  (ls): completion requested {"line":10,"character":11}
+    ns: "intellisense"
+[1768915548523] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915548940] INFO  (ls): completion requested {"line":10,"character":12}
+    ns: "intellisense"
+[1768915548942] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915550420] INFO  (ls): completion requested {"line":10,"character":12}
+    ns: "intellisense"
+[1768915550422] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915552242] INFO  (ls): completion requested {"line":10,"character":12}
+    ns: "intellisense"
+[1768915552244] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915552863] INFO  (ls): completion requested {"line":10,"character":13}
+    ns: "intellisense"
+[1768915552865] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915552994] INFO  (ls): completion requested {"line":10,"character":14}
+    ns: "intellisense"
+[1768915552996] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915554090] INFO  (ls): completion requested {"line":10,"character":15}
+    ns: "intellisense"
+[1768915554092] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915554281] INFO  (ls): completion requested {"line":10,"character":16}
+    ns: "intellisense"
+[1768915554283] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915556201] INFO  (ls): completion requested {"line":10,"character":15}
+    ns: "intellisense"
+[1768915556203] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915556410] INFO  (ls): completion requested {"line":10,"character":16}
+    ns: "intellisense"
+[1768915556412] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915556551] INFO  (ls): completion requested {"line":10,"character":17}
+    ns: "intellisense"
+[1768915556553] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915557050] INFO  (ls): completion requested {"line":10,"character":18}
+    ns: "intellisense"
+[1768915557052] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915691740] INFO  (ls): completion requested {"line":1,"character":13}
+    ns: "intellisense"
+[1768915691742] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915696778] INFO  (ls): completion requested {"line":1,"character":16}
+    ns: "intellisense"
+[1768915696781] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915862247] INFO  (ls): completion requested {"line":13,"character":5}
+    ns: "intellisense"
+[1768915862249] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915862475] INFO  (ls): completion requested {"line":13,"character":6}
+    ns: "intellisense"
+[1768915862477] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915869616] INFO  (ls): completion requested {"line":13,"character":5}
+    ns: "intellisense"
+[1768915869619] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915874495] INFO  (ls): completion requested {"line":13,"character":9}
+    ns: "intellisense"
+[1768915874499] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915874726] INFO  (ls): completion requested {"line":13,"character":10}
+    ns: "intellisense"
+[1768915874728] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915875086] INFO  (ls): completion requested {"line":13,"character":11}
+    ns: "intellisense"
+[1768915875089] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915876716] INFO  (ls): completion requested {"line":13,"character":12}
+    ns: "intellisense"
+[1768915876719] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915877037] INFO  (ls): completion requested {"line":13,"character":13}
+    ns: "intellisense"
+[1768915877039] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915878455] INFO  (ls): completion requested {"line":13,"character":14}
+    ns: "intellisense"
+[1768915878458] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915878625] INFO  (ls): completion requested {"line":13,"character":15}
+    ns: "intellisense"
+[1768915878628] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915878797] INFO  (ls): completion requested {"line":13,"character":16}
+    ns: "intellisense"
+[1768915878799] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915878926] INFO  (ls): completion requested {"line":13,"character":17}
+    ns: "intellisense"
+[1768915878929] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915882736] INFO  (ls): completion requested {"line":13,"character":19}
+    ns: "intellisense"
+[1768915882738] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915882967] INFO  (ls): completion requested {"line":13,"character":20}
+    ns: "intellisense"
+[1768915882969] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915884386] INFO  (ls): completion requested {"line":13,"character":21}
+    ns: "intellisense"
+[1768915884388] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915890046] INFO  (ls): completion requested {"line":13,"character":25}
+    ns: "intellisense"
+[1768915890049] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915892957] INFO  (ls): completion requested {"line":13,"character":36}
+    ns: "intellisense"
+[1768915892959] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915919688] INFO  (ls): completion requested {"line":13,"character":22}
+    ns: "intellisense"
+[1768915919690] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915920148] INFO  (ls): completion requested {"line":13,"character":25}
+    ns: "intellisense"
+[1768915920151] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915922746] INFO  (ls): completion requested {"line":13,"character":33}
+    ns: "intellisense"
+[1768915922748] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915922920] INFO  (ls): completion requested {"line":13,"character":34}
+    ns: "intellisense"
+[1768915922923] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915924277] INFO  (ls): completion requested {"line":13,"character":38}
+    ns: "intellisense"
+[1768915924279] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915935767] INFO  (ls): completion requested {"line":13,"character":38}
+    ns: "intellisense"
+[1768915935769] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915938007] INFO  (ls): completion requested {"line":13,"character":38}
+    ns: "intellisense"
+[1768915938010] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915952867] INFO  (ls): completion requested {"line":13,"character":48}
+    ns: "intellisense"
+[1768915952870] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915958989] INFO  (ls): completion requested {"line":13,"character":53}
+    ns: "intellisense"
+[1768915958992] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915960328] INFO  (ls): completion requested {"line":13,"character":52}
+    ns: "intellisense"
+[1768915960330] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915964769] INFO  (ls): completion requested {"line":13,"character":53}
+    ns: "intellisense"
+[1768915964772] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915989111] INFO  (ls): completion requested {"line":13,"character":26}
+    ns: "intellisense"
+[1768915989114] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915993290] INFO  (ls): completion requested {"line":14,"character":16}
+    ns: "intellisense"
+[1768915993293] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768915999897] INFO  (ls): completion requested {"line":14,"character":32}
+    ns: "intellisense"
+[1768915999900] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916101161] INFO  (ls): completion requested {"line":9,"character":30}
+    ns: "intellisense"
+[1768916101164] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916145781] INFO  (ls): completion requested {"line":1,"character":23}
+    ns: "intellisense"
+[1768916145785] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916153493] INFO  (ls): completion requested {"line":15,"character":16}
+    ns: "intellisense"
+[1768916153496] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916211775] INFO  (ls): completion requested {"line":1,"character":16}
+    ns: "intellisense"
+[1768916211778] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916212792] INFO  (ls): completion requested {"line":1,"character":25}
+    ns: "intellisense"
+[1768916212795] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916213883] INFO  (ls): completion requested {"line":1,"character":24}
+    ns: "intellisense"
+[1768916213886] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916214083] INFO  (ls): completion requested {"line":1,"character":23}
+    ns: "intellisense"
+[1768916214086] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916214273] INFO  (ls): completion requested {"line":1,"character":22}
+    ns: "intellisense"
+[1768916214276] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916245643] INFO  (ls): completion requested {"line":9,"character":31}
+    ns: "intellisense"
+[1768916245646] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916250624] INFO  (ls): completion requested {"line":9,"character":31}
+    ns: "intellisense"
+[1768916250626] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916251414] INFO  (ls): completion requested {"line":9,"character":34}
+    ns: "intellisense"
+[1768916251417] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916251564] INFO  (ls): completion requested {"line":9,"character":35}
+    ns: "intellisense"
+[1768916251566] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916258840] INFO  (ls): completion requested {"line":18,"character":1}
+    ns: "intellisense"
+[1768916258842] INFO  (ls): no active connection completions count: 3
+    ns: "intellisense"
+[1768916261528] INFO  (ls): completion requested {"line":18,"character":1}
+    ns: "intellisense"
+[1768916261531] INFO  (ls): no active connection completions count: 3
+    ns: "intellisense"
+[1768916263150] INFO  (ls): completion requested {"line":18,"character":6}
+    ns: "intellisense"
+[1768916263152] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916264218] INFO  (ls): completion requested {"line":18,"character":1}
+    ns: "intellisense"
+[1768916264220] INFO  (ls): no active connection completions count: 3
+    ns: "intellisense"
+[1768916265475] INFO  (ls): completion requested {"line":18,"character":7}
+    ns: "intellisense"
+[1768916265479] INFO  (ls): no active connection completions count: 7
+    ns: "intellisense"
+[1768916266779] INFO  (ls): completion requested {"line":18,"character":9}
+    ns: "intellisense"
+[1768916266783] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768916267716] INFO  (ls): completion requested {"line":18,"character":14}
+    ns: "intellisense"
+[1768916267720] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916304909] INFO  (ls): completion requested {"line":17,"character":1}
+    ns: "intellisense"
+[1768916304911] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768916306890] INFO  (ls): completion requested {"line":17,"character":1}
+    ns: "intellisense"
+[1768916306893] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768916307781] INFO  (ls): completion requested {"line":17,"character":7}
+    ns: "intellisense"
+[1768916307785] INFO  (ls): no active connection completions count: 5
+    ns: "intellisense"
+[1768916309535] INFO  (ls): completion requested {"line":17,"character":13}
+    ns: "intellisense"
+[1768916309538] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768916312695] INFO  (ls): completion requested {"line":17,"character":18}
+    ns: "intellisense"
+[1768916312698] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916312883] INFO  (ls): completion requested {"line":17,"character":19}
+    ns: "intellisense"
+[1768916312886] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916313114] INFO  (ls): completion requested {"line":17,"character":20}
+    ns: "intellisense"
+[1768916313117] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916313553] INFO  (ls): completion requested {"line":17,"character":21}
+    ns: "intellisense"
+[1768916313556] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916315394] INFO  (ls): completion requested {"line":17,"character":22}
+    ns: "intellisense"
+[1768916315396] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916315734] INFO  (ls): completion requested {"line":17,"character":23}
+    ns: "intellisense"
+[1768916315737] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916315854] INFO  (ls): completion requested {"line":17,"character":24}
+    ns: "intellisense"
+[1768916315858] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916316174] INFO  (ls): completion requested {"line":17,"character":25}
+    ns: "intellisense"
+[1768916316177] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916328574] INFO  (ls): completion requested {"line":17,"character":17}
+    ns: "intellisense"
+[1768916328577] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916336796] INFO  (ls): completion requested {"line":17,"character":26}
+    ns: "intellisense"
+[1768916336799] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916342344] INFO  (ls): completion requested {"line":18,"character":5}
+    ns: "intellisense"
+[1768916342347] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916345323] INFO  (ls): completion requested {"line":18,"character":17}
+    ns: "intellisense"
+[1768916345326] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916346094] INFO  (ls): completion requested {"line":18,"character":18}
+    ns: "intellisense"
+[1768916346097] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916346233] INFO  (ls): completion requested {"line":18,"character":19}
+    ns: "intellisense"
+[1768916346236] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916347264] INFO  (ls): completion requested {"line":18,"character":18}
+    ns: "intellisense"
+[1768916347268] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916347573] INFO  (ls): completion requested {"line":18,"character":19}
+    ns: "intellisense"
+[1768916347577] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916349055] INFO  (ls): completion requested {"line":18,"character":20}
+    ns: "intellisense"
+[1768916349058] INFO  (ls): no active connection completions count: 12
+    ns: "intellisense"
+[1768916350245] INFO  (ls): completion requested {"line":18,"character":24}
+    ns: "intellisense"
+[1768916350248] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768916350965] INFO  (ls): completion requested {"line":18,"character":25}
+    ns: "intellisense"
+[1768916350968] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916351145] INFO  (ls): completion requested {"line":18,"character":26}
+    ns: "intellisense"
+[1768916351148] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916351303] INFO  (ls): completion requested {"line":18,"character":27}
+    ns: "intellisense"
+[1768916351306] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916351397] INFO  (ls): completion requested {"line":18,"character":28}
+    ns: "intellisense"
+[1768916351400] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916351604] INFO  (ls): completion requested {"line":18,"character":29}
+    ns: "intellisense"
+[1768916351607] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916354335] INFO  (ls): completion requested {"line":18,"character":29}
+    ns: "intellisense"
+[1768916354337] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916354463] INFO  (ls): completion requested {"line":18,"character":30}
+    ns: "intellisense"
+[1768916354466] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916354703] INFO  (ls): completion requested {"line":18,"character":31}
+    ns: "intellisense"
+[1768916354706] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916355734] INFO  (ls): completion requested {"line":18,"character":32}
+    ns: "intellisense"
+[1768916355737] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916356003] INFO  (ls): completion requested {"line":18,"character":33}
+    ns: "intellisense"
+[1768916356006] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916356715] INFO  (ls): completion requested {"line":18,"character":34}
+    ns: "intellisense"
+[1768916356719] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916357315] INFO  (ls): completion requested {"line":18,"character":36}
+    ns: "intellisense"
+[1768916357318] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916357783] INFO  (ls): completion requested {"line":18,"character":37}
+    ns: "intellisense"
+[1768916357787] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916359103] INFO  (ls): completion requested {"line":18,"character":35}
+    ns: "intellisense"
+[1768916359106] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916359355] INFO  (ls): completion requested {"line":18,"character":36}
+    ns: "intellisense"
+[1768916359358] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916359773] INFO  (ls): completion requested {"line":18,"character":37}
+    ns: "intellisense"
+[1768916359777] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916360054] INFO  (ls): completion requested {"line":18,"character":38}
+    ns: "intellisense"
+[1768916360057] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916360484] INFO  (ls): completion requested {"line":18,"character":39}
+    ns: "intellisense"
+[1768916360488] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916360964] INFO  (ls): completion requested {"line":18,"character":40}
+    ns: "intellisense"
+[1768916360967] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916361925] INFO  (ls): completion requested {"line":18,"character":41}
+    ns: "intellisense"
+[1768916361928] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916362783] INFO  (ls): completion requested {"line":18,"character":44}
+    ns: "intellisense"
+[1768916362787] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916363656] INFO  (ls): completion requested {"line":18,"character":46}
+    ns: "intellisense"
+[1768916363659] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916363855] INFO  (ls): completion requested {"line":18,"character":47}
+    ns: "intellisense"
+[1768916363858] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916363953] INFO  (ls): completion requested {"line":18,"character":48}
+    ns: "intellisense"
+[1768916363957] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916365905] INFO  (ls): completion requested {"line":18,"character":49}
+    ns: "intellisense"
+[1768916365908] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916366276] INFO  (ls): completion requested {"line":18,"character":50}
+    ns: "intellisense"
+[1768916366280] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916366904] INFO  (ls): completion requested {"line":18,"character":50}
+    ns: "intellisense"
+[1768916366907] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916367285] INFO  (ls): completion requested {"line":18,"character":51}
+    ns: "intellisense"
+[1768916367287] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916369314] INFO  (ls): completion requested {"line":18,"character":45}
+    ns: "intellisense"
+[1768916369318] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916369555] INFO  (ls): completion requested {"line":18,"character":46}
+    ns: "intellisense"
+[1768916369557] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916369885] INFO  (ls): completion requested {"line":18,"character":47}
+    ns: "intellisense"
+[1768916369889] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916370543] INFO  (ls): completion requested {"line":18,"character":48}
+    ns: "intellisense"
+[1768916370546] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916371173] INFO  (ls): completion requested {"line":18,"character":49}
+    ns: "intellisense"
+[1768916371176] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916371393] INFO  (ls): completion requested {"line":18,"character":50}
+    ns: "intellisense"
+[1768916371397] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916371584] INFO  (ls): completion requested {"line":18,"character":51}
+    ns: "intellisense"
+[1768916371587] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916371815] INFO  (ls): completion requested {"line":18,"character":52}
+    ns: "intellisense"
+[1768916371818] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916382084] INFO  (ls): completion requested {"line":19,"character":5}
+    ns: "intellisense"
+[1768916382087] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916383454] INFO  (ls): completion requested {"line":19,"character":5}
+    ns: "intellisense"
+[1768916383457] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916384275] INFO  (ls): completion requested {"line":19,"character":9}
+    ns: "intellisense"
+[1768916384277] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916384573] INFO  (ls): completion requested {"line":19,"character":10}
+    ns: "intellisense"
+[1768916384576] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916384764] INFO  (ls): completion requested {"line":19,"character":11}
+    ns: "intellisense"
+[1768916384767] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916385844] INFO  (ls): completion requested {"line":19,"character":12}
+    ns: "intellisense"
+[1768916385850] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916388336] INFO  (ls): completion requested {"line":19,"character":13}
+    ns: "intellisense"
+[1768916388339] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916392074] INFO  (ls): completion requested {"line":20,"character":5}
+    ns: "intellisense"
+[1768916392078] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916399606] INFO  (ls): completion requested {"line":20,"character":5}
+    ns: "intellisense"
+[1768916399609] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916402646] INFO  (ls): completion requested {"line":20,"character":8}
+    ns: "intellisense"
+[1768916402649] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916403205] INFO  (ls): completion requested {"line":20,"character":9}
+    ns: "intellisense"
+[1768916403208] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916403627] INFO  (ls): completion requested {"line":20,"character":10}
+    ns: "intellisense"
+[1768916403630] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916403765] INFO  (ls): completion requested {"line":20,"character":11}
+    ns: "intellisense"
+[1768916403768] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916403874] INFO  (ls): completion requested {"line":20,"character":12}
+    ns: "intellisense"
+[1768916403877] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916407824] INFO  (ls): completion requested {"line":20,"character":13}
+    ns: "intellisense"
+[1768916407827] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916408484] INFO  (ls): completion requested {"line":20,"character":14}
+    ns: "intellisense"
+[1768916408487] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916408734] INFO  (ls): completion requested {"line":20,"character":15}
+    ns: "intellisense"
+[1768916408738] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916409054] INFO  (ls): completion requested {"line":20,"character":16}
+    ns: "intellisense"
+[1768916409057] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916412044] INFO  (ls): completion requested {"line":21,"character":5}
+    ns: "intellisense"
+[1768916412047] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916413556] INFO  (ls): completion requested {"line":21,"character":7}
+    ns: "intellisense"
+[1768916413559] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916414274] INFO  (ls): completion requested {"line":21,"character":7}
+    ns: "intellisense"
+[1768916414277] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916416594] INFO  (ls): completion requested {"line":21,"character":12}
+    ns: "intellisense"
+[1768916416597] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916417915] INFO  (ls): completion requested {"line":21,"character":16}
+    ns: "intellisense"
+[1768916417918] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916419345] INFO  (ls): completion requested {"line":21,"character":17}
+    ns: "intellisense"
+[1768916419349] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916420564] INFO  (ls): completion requested {"line":21,"character":17}
+    ns: "intellisense"
+[1768916420568] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916425824] INFO  (ls): completion requested {"line":21,"character":25}
+    ns: "intellisense"
+[1768916425828] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916430044] INFO  (ls): completion requested {"line":21,"character":36}
+    ns: "intellisense"
+[1768916430048] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916436986] INFO  (ls): completion requested {"line":21,"character":43}
+    ns: "intellisense"
+[1768916436989] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916452471] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1768916553190] INFO  (ls): completion requested {"line":28,"character":1}
+    ns: "intellisense"
+[1768916553194] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768916554060] INFO  (ls): completion requested {"line":28,"character":1}
+    ns: "intellisense"
+[1768916554064] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768916555116] INFO  (ls): completion requested {"line":28,"character":7}
+    ns: "intellisense"
+[1768916555120] INFO  (ls): no active connection completions count: 5
+    ns: "intellisense"
+[1768916556848] INFO  (ls): completion requested {"line":28,"character":13}
+    ns: "intellisense"
+[1768916556853] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768916564205] INFO  (ls): completion requested {"line":28,"character":18}
+    ns: "intellisense"
+[1768916564211] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916564435] INFO  (ls): completion requested {"line":28,"character":19}
+    ns: "intellisense"
+[1768916564440] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916564595] INFO  (ls): completion requested {"line":28,"character":20}
+    ns: "intellisense"
+[1768916564600] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916564724] INFO  (ls): completion requested {"line":28,"character":21}
+    ns: "intellisense"
+[1768916564729] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916566395] INFO  (ls): completion requested {"line":28,"character":22}
+    ns: "intellisense"
+[1768916566401] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916597508] INFO  (ls): completion requested {"line":33,"character":19}
+    ns: "intellisense"
+[1768916597513] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916597726] INFO  (ls): completion requested {"line":33,"character":20}
+    ns: "intellisense"
+[1768916597731] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916597855] INFO  (ls): completion requested {"line":33,"character":21}
+    ns: "intellisense"
+[1768916597861] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916597977] INFO  (ls): completion requested {"line":33,"character":22}
+    ns: "intellisense"
+[1768916597983] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916618345] INFO  (ls): completion requested {"line":29,"character":5}
+    ns: "intellisense"
+[1768916618351] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916618468] INFO  (ls): completion requested {"line":29,"character":6}
+    ns: "intellisense"
+[1768916618473] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916618689] INFO  (ls): completion requested {"line":29,"character":7}
+    ns: "intellisense"
+[1768916618695] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916619366] INFO  (ls): completion requested {"line":29,"character":8}
+    ns: "intellisense"
+[1768916619371] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916621644] INFO  (ls): completion requested {"line":29,"character":9}
+    ns: "intellisense"
+[1768916621649] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916629686] INFO  (ls): completion requested {"line":29,"character":9}
+    ns: "intellisense"
+[1768916629691] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916630035] INFO  (ls): completion requested {"line":29,"character":10}
+    ns: "intellisense"
+[1768916630040] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916630255] INFO  (ls): completion requested {"line":29,"character":11}
+    ns: "intellisense"
+[1768916630261] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916630386] INFO  (ls): completion requested {"line":29,"character":12}
+    ns: "intellisense"
+[1768916630391] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916631856] INFO  (ls): completion requested {"line":29,"character":13}
+    ns: "intellisense"
+[1768916631861] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916632425] INFO  (ls): completion requested {"line":29,"character":14}
+    ns: "intellisense"
+[1768916632429] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916632555] INFO  (ls): completion requested {"line":29,"character":15}
+    ns: "intellisense"
+[1768916632560] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916633975] INFO  (ls): completion requested {"line":29,"character":14}
+    ns: "intellisense"
+[1768916633981] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916634255] INFO  (ls): completion requested {"line":29,"character":15}
+    ns: "intellisense"
+[1768916634260] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916634456] INFO  (ls): completion requested {"line":29,"character":16}
+    ns: "intellisense"
+[1768916634462] INFO  (ls): no active connection completions count: 12
+    ns: "intellisense"
+[1768916635526] INFO  (ls): completion requested {"line":29,"character":20}
+    ns: "intellisense"
+[1768916635532] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768916637046] INFO  (ls): completion requested {"line":29,"character":21}
+    ns: "intellisense"
+[1768916637050] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916637245] INFO  (ls): completion requested {"line":29,"character":22}
+    ns: "intellisense"
+[1768916637251] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916637446] INFO  (ls): completion requested {"line":29,"character":23}
+    ns: "intellisense"
+[1768916637452] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916637486] INFO  (ls): completion requested {"line":29,"character":24}
+    ns: "intellisense"
+[1768916637491] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916637906] INFO  (ls): completion requested {"line":29,"character":25}
+    ns: "intellisense"
+[1768916637912] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916638155] INFO  (ls): completion requested {"line":29,"character":26}
+    ns: "intellisense"
+[1768916638161] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916638377] INFO  (ls): completion requested {"line":29,"character":27}
+    ns: "intellisense"
+[1768916638381] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916638469] INFO  (ls): completion requested {"line":29,"character":28}
+    ns: "intellisense"
+[1768916638473] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916641866] INFO  (ls): completion requested {"line":29,"character":29}
+    ns: "intellisense"
+[1768916641873] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916642285] INFO  (ls): completion requested {"line":29,"character":30}
+    ns: "intellisense"
+[1768916642291] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916643286] INFO  (ls): completion requested {"line":29,"character":32}
+    ns: "intellisense"
+[1768916643291] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916644175] INFO  (ls): completion requested {"line":29,"character":33}
+    ns: "intellisense"
+[1768916644181] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916644514] INFO  (ls): completion requested {"line":29,"character":34}
+    ns: "intellisense"
+[1768916644518] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916644794] INFO  (ls): completion requested {"line":29,"character":35}
+    ns: "intellisense"
+[1768916644799] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916644964] INFO  (ls): completion requested {"line":29,"character":36}
+    ns: "intellisense"
+[1768916644969] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916645257] INFO  (ls): completion requested {"line":29,"character":37}
+    ns: "intellisense"
+[1768916645266] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916647527] INFO  (ls): completion requested {"line":29,"character":36}
+    ns: "intellisense"
+[1768916647534] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916648295] INFO  (ls): completion requested {"line":29,"character":37}
+    ns: "intellisense"
+[1768916648302] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916650107] INFO  (ls): completion requested {"line":29,"character":39}
+    ns: "intellisense"
+[1768916650112] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916650355] INFO  (ls): completion requested {"line":29,"character":40}
+    ns: "intellisense"
+[1768916650361] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916650495] INFO  (ls): completion requested {"line":29,"character":41}
+    ns: "intellisense"
+[1768916650501] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916650605] INFO  (ls): completion requested {"line":29,"character":42}
+    ns: "intellisense"
+[1768916650611] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916658419] INFO  (ls): completion requested {"line":29,"character":43}
+    ns: "intellisense"
+[1768916658423] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916659295] INFO  (ls): completion requested {"line":29,"character":44}
+    ns: "intellisense"
+[1768916659301] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916659445] INFO  (ls): completion requested {"line":29,"character":45}
+    ns: "intellisense"
+[1768916659449] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916659695] INFO  (ls): completion requested {"line":29,"character":46}
+    ns: "intellisense"
+[1768916659700] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916660966] INFO  (ls): completion requested {"line":29,"character":38}
+    ns: "intellisense"
+[1768916660970] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916661138] INFO  (ls): completion requested {"line":29,"character":39}
+    ns: "intellisense"
+[1768916661142] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916661685] INFO  (ls): completion requested {"line":29,"character":40}
+    ns: "intellisense"
+[1768916661691] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916662285] INFO  (ls): completion requested {"line":29,"character":41}
+    ns: "intellisense"
+[1768916662291] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916663266] INFO  (ls): completion requested {"line":29,"character":42}
+    ns: "intellisense"
+[1768916663271] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916664666] INFO  (ls): completion requested {"line":29,"character":43}
+    ns: "intellisense"
+[1768916664671] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916664907] INFO  (ls): completion requested {"line":29,"character":44}
+    ns: "intellisense"
+[1768916664913] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916665207] INFO  (ls): completion requested {"line":29,"character":45}
+    ns: "intellisense"
+[1768916665211] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916675805] INFO  (ls): completion requested {"line":30,"character":5}
+    ns: "intellisense"
+[1768916675809] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916675957] INFO  (ls): completion requested {"line":30,"character":6}
+    ns: "intellisense"
+[1768916675962] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916676165] INFO  (ls): completion requested {"line":30,"character":7}
+    ns: "intellisense"
+[1768916676169] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916676267] INFO  (ls): completion requested {"line":30,"character":8}
+    ns: "intellisense"
+[1768916676273] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916677415] INFO  (ls): completion requested {"line":30,"character":9}
+    ns: "intellisense"
+[1768916677421] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916677596] INFO  (ls): completion requested {"line":30,"character":10}
+    ns: "intellisense"
+[1768916677601] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916677811] INFO  (ls): completion requested {"line":30,"character":11}
+    ns: "intellisense"
+[1768916677816] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916677974] INFO  (ls): completion requested {"line":30,"character":12}
+    ns: "intellisense"
+[1768916677979] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916680036] INFO  (ls): completion requested {"line":30,"character":13}
+    ns: "intellisense"
+[1768916680041] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916680215] INFO  (ls): completion requested {"line":30,"character":14}
+    ns: "intellisense"
+[1768916680222] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916680375] INFO  (ls): completion requested {"line":30,"character":15}
+    ns: "intellisense"
+[1768916680381] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916680446] INFO  (ls): completion requested {"line":30,"character":16}
+    ns: "intellisense"
+[1768916680452] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916681506] INFO  (ls): completion requested {"line":30,"character":17}
+    ns: "intellisense"
+[1768916681512] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916685546] INFO  (ls): completion requested {"line":30,"character":25}
+    ns: "intellisense"
+[1768916685552] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916703625] INFO  (ls): completion requested {"line":42,"character":18}
+    ns: "intellisense"
+[1768916703631] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916704375] INFO  (ls): completion requested {"line":42,"character":19}
+    ns: "intellisense"
+[1768916704381] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916704943] INFO  (ls): completion requested {"line":42,"character":19}
+    ns: "intellisense"
+[1768916704949] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916705265] INFO  (ls): completion requested {"line":42,"character":20}
+    ns: "intellisense"
+[1768916705270] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916723099] INFO  (ls): completion requested {"line":30,"character":41}
+    ns: "intellisense"
+[1768916723106] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916728126] INFO  (ls): completion requested {"line":32,"character":20}
+    ns: "intellisense"
+[1768916728134] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768916794236] INFO  (ls): completion requested {"line":43,"character":42}
+    ns: "intellisense"
+[1768916794244] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917020135] INFO  (ls): completion requested {"line":55,"character":14}
+    ns: "intellisense"
+[1768917020145] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917022465] INFO  (ls): completion requested {"line":55,"character":22}
+    ns: "intellisense"
+[1768917022475] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917025725] INFO  (ls): completion requested {"line":55,"character":27}
+    ns: "intellisense"
+[1768917025732] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917027284] INFO  (ls): completion requested {"line":55,"character":31}
+    ns: "intellisense"
+[1768917027291] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917036410] INFO  (ls): completion requested {"line":56,"character":19}
+    ns: "intellisense"
+[1768917036419] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917039822] INFO  (ls): completion requested {"line":56,"character":22}
+    ns: "intellisense"
+[1768917039833] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917045245] INFO  (ls): completion requested {"line":56,"character":24}
+    ns: "intellisense"
+[1768917045253] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917047235] INFO  (ls): completion requested {"line":56,"character":32}
+    ns: "intellisense"
+[1768917047245] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917049114] INFO  (ls): completion requested {"line":56,"character":33}
+    ns: "intellisense"
+[1768917049122] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917049435] INFO  (ls): completion requested {"line":56,"character":35}
+    ns: "intellisense"
+[1768917049443] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917338075] INFO  (ls): completion requested {"line":56,"character":36}
+    ns: "intellisense"
+[1768917338085] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917355965] INFO  (ls): completion requested {"line":57,"character":19}
+    ns: "intellisense"
+[1768917355974] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917356929] INFO  (ls): completion requested {"line":57,"character":23}
+    ns: "intellisense"
+[1768917356936] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917357027] INFO  (ls): completion requested {"line":57,"character":24}
+    ns: "intellisense"
+[1768917357034] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917358384] INFO  (ls): completion requested {"line":57,"character":23}
+    ns: "intellisense"
+[1768917358393] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917363776] INFO  (ls): completion requested {"line":58,"character":15}
+    ns: "intellisense"
+[1768917363783] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917367294] INFO  (ls): completion requested {"line":58,"character":16}
+    ns: "intellisense"
+[1768917367302] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917368407] INFO  (ls): completion requested {"line":58,"character":23}
+    ns: "intellisense"
+[1768917368417] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917371186] INFO  (ls): completion requested {"line":58,"character":31}
+    ns: "intellisense"
+[1768917371195] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917372186] INFO  (ls): completion requested {"line":58,"character":33}
+    ns: "intellisense"
+[1768917372193] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917378576] INFO  (ls): completion requested {"line":58,"character":32}
+    ns: "intellisense"
+[1768917378584] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917378986] INFO  (ls): completion requested {"line":58,"character":33}
+    ns: "intellisense"
+[1768917378993] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917379236] INFO  (ls): completion requested {"line":58,"character":34}
+    ns: "intellisense"
+[1768917379244] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917379356] INFO  (ls): completion requested {"line":58,"character":35}
+    ns: "intellisense"
+[1768917379365] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917439745] INFO  (ls): completion requested {"line":66,"character":1}
+    ns: "intellisense"
+[1768917439758] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768917440654] INFO  (ls): completion requested {"line":66,"character":7}
+    ns: "intellisense"
+[1768917440663] INFO  (ls): no active connection completions count: 5
+    ns: "intellisense"
+[1768917441619] INFO  (ls): completion requested {"line":66,"character":13}
+    ns: "intellisense"
+[1768917441630] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768917442328] INFO  (ls): completion requested {"line":66,"character":12}
+    ns: "intellisense"
+[1768917442339] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768917445589] INFO  (ls): completion requested {"line":67,"character":9}
+    ns: "intellisense"
+[1768917445600] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768917445948] INFO  (ls): completion requested {"line":67,"character":10}
+    ns: "intellisense"
+[1768917445958] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917475540] INFO  (ls): completion requested {"line":69,"character":16}
+    ns: "intellisense"
+[1768917475551] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917477078] INFO  (ls): completion requested {"line":69,"character":17}
+    ns: "intellisense"
+[1768917477086] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917477209] INFO  (ls): completion requested {"line":69,"character":18}
+    ns: "intellisense"
+[1768917477218] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917478438] INFO  (ls): completion requested {"line":69,"character":17}
+    ns: "intellisense"
+[1768917478447] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917479870] INFO  (ls): completion requested {"line":69,"character":24}
+    ns: "intellisense"
+[1768917479881] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917549491] INFO  (ls): completion requested {"line":70,"character":19}
+    ns: "intellisense"
+[1768917549503] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917572992] INFO  (ls): completion requested {"line":71,"character":15}
+    ns: "intellisense"
+[1768917573004] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917585774] INFO  (ls): completion requested {"line":72,"character":16}
+    ns: "intellisense"
+[1768917585785] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917586464] INFO  (ls): completion requested {"line":72,"character":17}
+    ns: "intellisense"
+[1768917586473] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917587901] INFO  (ls): completion requested {"line":72,"character":17}
+    ns: "intellisense"
+[1768917587911] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917600652] INFO  (ls): completion requested {"line":72,"character":19}
+    ns: "intellisense"
+[1768917600661] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917625734] INFO  (ls): completion requested {"line":73,"character":19}
+    ns: "intellisense"
+[1768917625746] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917634023] INFO  (ls): completion requested {"line":74,"character":17}
+    ns: "intellisense"
+[1768917634032] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917634583] INFO  (ls): completion requested {"line":74,"character":18}
+    ns: "intellisense"
+[1768917634593] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917634883] INFO  (ls): completion requested {"line":74,"character":19}
+    ns: "intellisense"
+[1768917634892] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917635515] INFO  (ls): completion requested {"line":74,"character":20}
+    ns: "intellisense"
+[1768917635526] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917694527] INFO  (ls): completion requested {"line":80,"character":2}
+    ns: "intellisense"
+[1768917694536] INFO  (ls): no active connection completions count: 14
+    ns: "intellisense"
+[1768917694697] INFO  (ls): completion requested {"line":80,"character":4}
+    ns: "intellisense"
+[1768917694706] INFO  (ls): no active connection completions count: 14
+    ns: "intellisense"
+[1768917694927] INFO  (ls): completion requested {"line":80,"character":5}
+    ns: "intellisense"
+[1768917694936] INFO  (ls): no active connection completions count: 14
+    ns: "intellisense"
+[1768917695007] INFO  (ls): completion requested {"line":80,"character":6}
+    ns: "intellisense"
+[1768917695017] INFO  (ls): no active connection completions count: 14
+    ns: "intellisense"
+[1768917697589] INFO  (ls): completion requested {"line":80,"character":1}
+    ns: "intellisense"
+[1768917697599] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768917698471] INFO  (ls): completion requested {"line":80,"character":7}
+    ns: "intellisense"
+[1768917698480] INFO  (ls): no active connection completions count: 5
+    ns: "intellisense"
+[1768917700336] INFO  (ls): completion requested {"line":80,"character":13}
+    ns: "intellisense"
+[1768917700348] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768917705677] INFO  (ls): completion requested {"line":80,"character":21}
+    ns: "intellisense"
+[1768917705689] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917713410] INFO  (ls): completion requested {"line":83,"character":1}
+    ns: "intellisense"
+[1768917713421] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768917714251] INFO  (ls): completion requested {"line":83,"character":7}
+    ns: "intellisense"
+[1768917714264] INFO  (ls): no active connection completions count: 5
+    ns: "intellisense"
+[1768917716106] INFO  (ls): completion requested {"line":83,"character":13}
+    ns: "intellisense"
+[1768917716118] INFO  (ls): no active connection completions count: 1
+    ns: "intellisense"
+[1768917717017] INFO  (ls): completion requested {"line":83,"character":17}
+    ns: "intellisense"
+[1768917717029] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"
+[1768917865809] INFO  (ls): completion requested {"line":83,"character":17}
+    ns: "intellisense"
+[1768917865822] INFO  (ls): no active connection completions count: 0
+    ns: "intellisense"

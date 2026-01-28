@@ -1,0 +1,46 @@
+{
+  "version": 3,
+  "responderUsername": "",
+  "initialLocation": "panel",
+  "requests": [],
+  "sessionId": "6e40dcb5-631f-476e-af7e-a4b5087eed30",
+  "creationDate": 1769409943146,
+  "lastMessageDate": 1769409943146,
+  "hasPendingEdits": false,
+  "inputState": {
+    "contrib": {
+      "chatDynamicVariableModel": []
+    },
+    "attachments": [
+      {
+        "kind": "file",
+        "value": {
+          "$mid": 1,
+          "fsPath": "/home/hyzin/Hyzin/code/learn/dart/calculator/main.dart",
+          "external": "file:///home/hyzin/Hyzin/code/learn/dart/calculator/main.dart",
+          "path": "/home/hyzin/Hyzin/code/learn/dart/calculator/main.dart",
+          "scheme": "file"
+        },
+        "id": "file:///home/hyzin/Hyzin/code/learn/dart/calculator/main.dart",
+        "name": "main.dart"
+      }
+    ],
+    "mode": {
+      "id": "agent",
+      "kind": "agent"
+    },
+    "inputText": "",
+    "selections": [
+      {
+        "startLineNumber": 1,
+        "startColumn": 1,
+        "endLineNumber": 1,
+        "endColumn": 1,
+        "selectionStartLineNumber": 1,
+        "selectionStartColumn": 1,
+        "positionLineNumber": 1,
+        "positionColumn": 1
+      }
+    ]
+  }
+}

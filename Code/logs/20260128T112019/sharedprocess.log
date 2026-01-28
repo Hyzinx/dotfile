@@ -1,0 +1,7 @@
+2026-01-28 11:20:24.667 [info] Getting Manifest... golang.go
+2026-01-28 11:20:24.915 [info] Installing extension: golang.go {"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"},"pinned":false,"operation":3,"isApplicationScoped":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/hyzin/.vscode/extensions/extensions.json","path":"/home/hyzin/.vscode/extensions/extensions.json","scheme":"vscode-userdata"}}
+2026-01-28 11:20:26.662 [info] Extension signature verification result for golang.go: Success. Internal Code: 0. Executed: true. Duration: 649ms.
+2026-01-28 11:20:26.702 [info] Extracted extension to file:///home/hyzin/.vscode/extensions/golang.go-0.52.2: golang.go
+2026-01-28 11:20:26.711 [info] Renamed to /home/hyzin/.vscode/extensions/golang.go-0.52.2
+2026-01-28 11:20:26.728 [info] Marked extension as removed golang.go-0.52.1
+2026-01-28 11:20:26.734 [info] Extension installed successfully: golang.go vscode-userdata:/home/hyzin/.vscode/extensions/extensions.json

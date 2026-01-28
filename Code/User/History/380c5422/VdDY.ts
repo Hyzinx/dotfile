@@ -1,0 +1,9 @@
+import { type User,PrismaClient } from "../generated/prisma/client.js";
+
+const prisma = new PrismaClient();
+class UserRepository {
+  AddUserToDatabase = async (user: User) => {
+    return prisma;
+  };
+}
+export const userRepository: UserRepository = new UserRepository();

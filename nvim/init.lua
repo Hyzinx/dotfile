@@ -1,0 +1,3 @@
+require("hyzin")
+print("hello")
+

@@ -1,0 +1,7 @@
+from levels import Level1
+
+levl1 =Level1.Level1
+
+levl1.SayHelloToHacker()
+levl1.SayWellcomToUser("Hyzin")
+levl1.ConvertStringNumberToInt("1234")

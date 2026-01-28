@@ -1,0 +1,5 @@
+2026-01-28 11:20:19.533 [info] update#setState idle
+2026-01-28 11:20:49.536 [info] update#setState checking for updates
+2026-01-28 11:20:49.635 [info] update#setState available for download
+2026-01-28 11:21:37.313 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 7472]: crashed with code 15 and reason 'killed'
+2026-01-28 11:21:37.479 [info] Extension host with pid 7473 exited with code: 0, signal: unknown.

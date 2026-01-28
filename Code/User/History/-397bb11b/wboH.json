@@ -1,0 +1,11 @@
+{
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.sideBar.location": "right",
+    "workbench.colorTheme": "Ayu Dark Bordered",
+    "workbench.iconTheme": "icons",
+    "workbench.editor.empty.hint": "hidden",
+    "editor.minimap.enabled": false,
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    }
+}

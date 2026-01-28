@@ -1,0 +1,139 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "8e075c498f966b6b8e51f7a1ebbd1397a2f6d5cb7694571c3422490617755c00",
+    "telemetry.devDeviceId": "8a988463-be15-4ee9-8446-2f1b9f2d176b",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/hyzin/Hyzin/code/projects/bioCs/api"
+            },
+            {
+                "folderUri": "file:///home/hyzin/Hyzin/code/learn/dart/calculator"
+            },
+            {
+                "folderUri": "file:///home/hyzin/Hyzin/code/learn/dart/basics"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 42,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/hyzin": "__default__profile__",
+            "file:///home/hyzin/Hyzin/code/preSecurity/Limbo/EclassHacker/networkSkill": "__default__profile__",
+            "file:///home/hyzin/Hyzin/code/preSecurity/Limbo/EclassHacker/programmingSkill": "__default__profile__",
+            "file:///home/hyzin/Hyzin/code/frontend/htmlCss/chapter1": "__default__profile__",
+            "file:///home/hyzin/Hyzin/cyberSecurity/levelE": "__default__profile__",
+            "file:///home/hyzin/Hyzin/code/project/bioCs/database": "__default__profile__",
+            "file:///home/hyzin/Hyzin/code/projects/bioCs/api": "__default__profile__",
+            "file:///home/hyzin/Hyzin/code/projects/bioCs/database": "__default__profile__",
+            "file:///home/hyzin/Hyzin/code/golang/concurrency": "__default__profile__",
+            "file:///home/hyzin/Hyzin/code/javascript/learn/executionContext": "__default__profile__",
+            "file:///home/hyzin/Hyzin/code/learn/dart/basics": "__default__profile__",
+            "file:///home/hyzin/Hyzin/code/learn/dart/calculator": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#10141c",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#555e73",
+            "background": "#10141c",
+            "editorBackground": "#10141c",
+            "titleBarBackground": "#0d1017",
+            "titleBarBorder": "#1b1f29",
+            "activityBarBackground": "#0d1017",
+            "activityBarBorder": "#1b1f29",
+            "sideBarBackground": "#0d1017",
+            "sideBarBorder": "#1b1f29",
+            "statusBarBackground": "#0d1017",
+            "statusBarBorder": "#1b1f29",
+            "statusBarNoFolderBackground": "#141821"
+        },
+        "layoutInfo": {
+            "sideBarSide": "right",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 170,
+            "workspaces": {
+                "e197de998175669534fc894ac19bebd8": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "8c9bcdbd3ef5691777b0cf337b79e17c": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "def742d561c600d0d3f9c56375852203": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "2e6991c5ab270fabaaba2e5ee80cef29": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "fd0fc215e17200feed9b88051798d452": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "d19a1c6f4299299a6ccce55ced61a4f6": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "f55bc81667a474a0e63ab93cf2a12003": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "c6787d21d140a03211dc7cf7ab7206fc": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "c4c4aee2708aa4d70db417d4ea9d65f2": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "3e275aaf141817719da12ef744dad54e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "add0fcb4415f091238f246b50771213e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "2ac88cdc45342e1bd554030ccf6f2bc8": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/hyzin/Hyzin/code/learn/dart/basics",
+            "backupPath": "/home/hyzin/.config/Code/Backups/432e7e995e8d06c16c6d71342b8da40f",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 792,
+                "height": 853,
+                "zoomLevel": 1
+            }
+        },
+        "openedWindows": []
+    }
+}

@@ -1,0 +1,12 @@
+2026-01-26 08:00:59.321 [info] Getting Manifest... dart-code.dart-code
+2026-01-26 08:00:59.602 [info] Installing extension: dart-code.dart-code {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/hyzin/.vscode/extensions/extensions.json","path":"/home/hyzin/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"}}
+2026-01-26 08:01:06.197 [info] Extension signature verification result for dart-code.dart-code: Success. Internal Code: 0. Executed: true. Duration: 801ms.
+2026-01-26 08:01:11.943 [info] Extracted extension to file:///home/hyzin/.vscode/extensions/dart-code.dart-code-3.126.0: dart-code.dart-code
+2026-01-26 08:01:12.294 [info] Renamed to /home/hyzin/.vscode/extensions/dart-code.dart-code-3.126.0
+2026-01-26 08:01:12.317 [info] Extension installed successfully: dart-code.dart-code vscode-userdata:/home/hyzin/.vscode/extensions/extensions.json
+2026-01-26 08:01:24.032 [info] Getting Manifest... oscarcs.dart-syntax-highlighting-only
+2026-01-26 08:01:24.240 [info] Installing extension: oscarcs.dart-syntax-highlighting-only {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/hyzin/.vscode/extensions/extensions.json","path":"/home/hyzin/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.108.0","date":"2026-01-08T13:53:10.781Z"}}
+2026-01-26 08:01:25.778 [info] Extension signature verification result for oscarcs.dart-syntax-highlighting-only: Success. Internal Code: 0. Executed: true. Duration: 542ms.
+2026-01-26 08:01:25.785 [info] Extracted extension to file:///home/hyzin/.vscode/extensions/oscarcs.dart-syntax-highlighting-only-1.0.1: oscarcs.dart-syntax-highlighting-only
+2026-01-26 08:01:25.791 [info] Renamed to /home/hyzin/.vscode/extensions/oscarcs.dart-syntax-highlighting-only-1.0.1
+2026-01-26 08:01:25.808 [info] Extension installed successfully: oscarcs.dart-syntax-highlighting-only vscode-userdata:/home/hyzin/.vscode/extensions/extensions.json

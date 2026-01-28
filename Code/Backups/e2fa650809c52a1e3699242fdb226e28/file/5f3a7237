@@ -1,0 +1,4 @@
+file:///home/hyzin/Hyzin/code/projects/bioCs/api/src/db/database.ts {"mtime":1768929230058,"ctime":1768929203589,"size":102,"etag":"3ffp9ed3539","orphaned":false,"typeId":""}
+import { PrismaClient } from "../generated/prisma/client.js";
+
+export const prisma = new PrismaClient();

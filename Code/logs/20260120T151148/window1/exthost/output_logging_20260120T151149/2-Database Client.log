@@ -1,0 +1,106 @@
+2026-01-20 15:11:50 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_tree
+2026-01-20 15:11:50 [DEBUG] Resource server started on port 8828
+2026-01-20 15:12:20 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost
+2026-01-20 15:12:20 [ INFO] Executing: USE hyzinPost
+2026-01-20 15:12:20 [ERROR] syntax error at or near "USE"
+2026-01-20 15:12:25 [ INFO] Executing: USE hyzinPost
+2026-01-20 15:12:25 [ERROR] syntax error at or near "USE"
+2026-01-20 15:12:28 [DEBUG] Creating PostgreSQL connection for 1768914485673/postgres_tree
+2026-01-20 15:17:50 [DEBUG] Connection 1768914485673/postgres_tree idle for 316s, closing...
+2026-01-20 15:17:50 [DEBUG] Closing connection 1768914485673/postgres_tree
+2026-01-20 15:35:04 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost
+2026-01-20 15:35:04 [ INFO] Executing: CREATE TABLE User(     User-Id INT ALWAYS AS IDENTITY PRIMARY KEY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT 0,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment-Id INT,     FOREIGN KEY(UserManagment-Id) REFERENCES User(User-Id) )
+2026-01-20 15:35:04 [ERROR] syntax error at or near "User"
+2026-01-20 15:35:10 [ INFO] Executing: CREATE TABLE "User"(     User-Id INT ALWAYS AS IDENTITY PRIMARY KEY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT 0,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment-Id INT,     FOREIGN KEY(UserManagment-Id) REFERENCES User(User-Id) )
+2026-01-20 15:35:10 [ERROR] syntax error at or near "User"
+2026-01-20 15:35:40 [ INFO] Executing: CREATE TABLE "User"(     User_Id INT ALWAYS AS IDENTITY PRIMARY KEY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT 0,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment_Id INT,     FOREIGN KEY(UserManagment-Id) REFERENCES User(User-Id) )
+2026-01-20 15:35:40 [ERROR] syntax error at or near "ALWAYS"
+2026-01-20 15:36:03 [ INFO] Executing: CREATE TABLE "User"(     User_Id INT ALWAYS AS IDENTITY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT 0,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment_Id INT,     FOREIGN KEY(UserManagment-Id) REFERENCES User(User-Id),     PRIMARY KEY(User_Id) )
+2026-01-20 15:36:03 [ERROR] syntax error at or near "ALWAYS"
+2026-01-20 15:36:05 [ INFO] Executing: CREATE TABLE "User"(     User_Id INT ALWAYS AS IDENTITY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT 0,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment_Id INT,     FOREIGN KEY(UserManagment-Id) REFERENCES User(User-Id),     PRIMARY KEY(User_Id) )
+2026-01-20 15:36:05 [ERROR] syntax error at or near "ALWAYS"
+2026-01-20 15:36:59 [ INFO] Executing: CREATE TABLE "User"(     User_Id INT GENERATED ALWAYS AS IDENTITY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT 0,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment_Id INT,     FOREIGN KEY(UserManagment-Id) REFERENCES User(User-Id),     PRIMARY KEY(User_Id) )
+2026-01-20 15:36:59 [ERROR] syntax error at or near "-"
+2026-01-20 15:37:06 [ INFO] Executing: CREATE TABLE "User"(     User_Id INT GENERATED ALWAYS AS IDENTITY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT 0,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment_Id INT,     FOREIGN KEY(UserManagment_Id) REFERENCES User(User-Id),     PRIMARY KEY(User_Id) )
+2026-01-20 15:37:06 [ERROR] syntax error at or near "User"
+2026-01-20 15:37:11 [ INFO] Executing: CREATE TABLE "User"(     User_Id INT GENERATED ALWAYS AS IDENTITY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT 0,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment_Id INT,     FOREIGN KEY(UserManagment_Id) REFERENCES "User"(User-Id),     PRIMARY KEY(User_Id) )
+2026-01-20 15:37:11 [ERROR] syntax error at or near "User"
+2026-01-20 15:37:16 [ INFO] Executing: CREATE TABLE "User"(     User_Id INT GENERATED ALWAYS AS IDENTITY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT 0,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment_Id INT,     FOREIGN KEY(UserManagment_Id) REFERENCES "User"(User_Id),     PRIMARY KEY(User_Id) )
+2026-01-20 15:37:16 [ERROR] column "userstate" is of type boolean but default expression is of type integer
+2026-01-20 15:37:27 [ INFO] Executing: CREATE TABLE "User"(     User_Id INT GENERATED ALWAYS AS IDENTITY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT F,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment_Id INT,     FOREIGN KEY(UserManagment_Id) REFERENCES "User"(User_Id),     PRIMARY KEY(User_Id) )
+2026-01-20 15:37:27 [ERROR] cannot use column reference in DEFAULT expression
+2026-01-20 15:37:33 [ INFO] Executing: CREATE TABLE "User"(     User_Id INT GENERATED ALWAYS AS IDENTITY,     FirstName VARCHAR(30) NOT NULL,     LastName VARCHAR(30) NOT NULL,     UserName VARCHAR(30) NOT NULL UNIQUE,     Email VARCHAR(100) NOT NULL UNIQUE,     HashPassword VARCHAR(200) NOT NULL,     UserAvatareUrl VARCHAR(400),     UserSummary VARCHAR(1500),     UserState BOOLEAN DEFAULT false,     UserGithubUrl VARCHAR(400),     UserXUrl VARCHAR(400),     UserLinkedInUrl VARCHAR(400),     UserManagment_Id INT,     FOREIGN KEY(UserManagment_Id) REFERENCES "User"(User_Id),     PRIMARY KEY(User_Id) )
+2026-01-20 15:37:33 [ INFO] Result: Completed in 9ms
+2026-01-20 15:37:33 [DEBUG] Start load foreignKey meta data...
+2026-01-20 15:37:33 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_meta
+2026-01-20 15:37:33 [DEBUG] Load foreignKey meta data success! cost: 9ms
+2026-01-20 15:37:33 [DEBUG] Closing connection 1768914485673/hyzinpost_meta
+2026-01-20 15:37:33 [DEBUG] Creating PostgreSQL connection for 1768914485673/postgres_tree
+2026-01-20 15:37:33 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_tree
+2026-01-20 15:37:55 [ INFO] Executing: SELECT * FROM "User" LIMIT 100
+2026-01-20 15:37:55 [ INFO] Result: Completed in 1ms
+2026-01-20 15:41:02 [ INFO] Executing: CREATE TABLE     UserFollower (         UserFollower_Id INT GENERATED ALWAYS AS IDENTITY,         User_id INT,         Follower_Id INT,         FOREIGN KEY (User_id) REFERENCES "User" (User_Id) FOREIGN KEY (Follower_Id) REFERENCES "User" (User_Id)     )
+2026-01-20 15:41:03 [ERROR] syntax error at or near "FOREIGN"
+2026-01-20 15:41:12 [ INFO] Executing: CREATE TABLE     UserFollower (         UserFollower_Id INT GENERATED ALWAYS AS IDENTITY,         User_id INT,         Follower_Id INT,         FOREIGN KEY (User_id) REFERENCES "User" (User_Id),         FOREIGN KEY (Follower_Id) REFERENCES "User" (User_Id)     )
+2026-01-20 15:41:12 [ INFO] Result: Completed in 8ms
+2026-01-20 15:41:12 [DEBUG] Start load foreignKey meta data...
+2026-01-20 15:41:12 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_meta
+2026-01-20 15:41:12 [DEBUG] Load foreignKey meta data success! cost: 9ms
+2026-01-20 15:41:12 [DEBUG] Closing connection 1768914485673/hyzinpost_meta
+2026-01-20 15:45:12 [ INFO] Executing: CREATE TABLE     RoleType (         RoleType_Id INT GENERATED ALWAYS IDENTITY,         RoleTypeName VARCHAR(50)     )
+2026-01-20 15:45:12 [ERROR] syntax error at or near "IDENTITY"
+2026-01-20 15:45:41 [ INFO] Executing: CREATE TABLE     RoleType (         RoleType_Id INT GENERATED ALWAYS AS IDENTITY,         RoleTypeName VARCHAR(50),         FOREIGN KEY (RoleType_Id)     )
+2026-01-20 15:45:41 [ERROR] syntax error at or near ")"
+2026-01-20 15:46:06 [ INFO] Executing: CREATE TABLE     RoleType (         RoleType_Id INT GENERATED ALWAYS AS IDENTITY,         RoleTypeName VARCHAR(50),         FOREIGN KEY(RoleType_Id)     )
+2026-01-20 15:46:06 [ERROR] syntax error at or near ")"
+2026-01-20 15:46:26 [ INFO] Executing: CREATE TABLE     RoleType (         RoleType_Id INT GENERATED ALWAYS AS IDENTITY,         RoleTypeName VARCHAR(50),         PRIMARY KEY(RoleType_Id)     )
+2026-01-20 15:46:26 [ INFO] Result: Completed in 6ms
+2026-01-20 15:46:26 [DEBUG] Creating PostgreSQL connection for 1768914485673/postgres_tree
+2026-01-20 15:46:26 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_tree
+2026-01-20 15:46:30 [ INFO] Executing: CREATE TABLE     TokenType (         TokenType_Id INT GENERATED ALWAYS IDENTITY,         TokenTypeName VARCHAR(50),         PRIMARY KEY(TokenType_Id)     )
+2026-01-20 15:46:30 [ERROR] syntax error at or near "IDENTITY"
+2026-01-20 15:46:36 [ INFO] Executing: CREATE TABLE     TokenType (         TokenType_Id INT GENERATED ALWAYS AS IDENTITY,         TokenTypeName VARCHAR(50),         PRIMARY KEY(TokenType_Id)     )
+2026-01-20 15:46:36 [ INFO] Result: Completed in 5ms
+2026-01-20 15:50:04 [ INFO] Executing: CREATE TABLE     Role (         Role_Id INT GENERATED ALWAYS AS IDENTITY,         User_id INT,         RoleType_Id INT,         PRIMARY KEY (Role_Id),         FOREIGN KEY (User_id) REFERENCES "User" (User_Id),         FOREIGN KEY (RoleType_Id) REFERENCES RoleType (RoleType_Id)     )
+2026-01-20 15:50:04 [ INFO] Result: Completed in 6ms
+2026-01-20 15:50:04 [DEBUG] Start load foreignKey meta data...
+2026-01-20 15:50:04 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_meta
+2026-01-20 15:50:04 [DEBUG] Load foreignKey meta data success! cost: 8ms
+2026-01-20 15:50:04 [DEBUG] Closing connection 1768914485673/hyzinpost_meta
+2026-01-20 15:55:50 [DEBUG] Connection 1768914485673/postgres_tree idle for 345s, closing...
+2026-01-20 15:55:50 [DEBUG] Closing connection 1768914485673/postgres_tree
+2026-01-20 15:56:22 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost
+2026-01-20 15:56:22 [ INFO] Executing: CREATE TABLE     Token (         Token_Id INT GENERATED ALWAYS AS IDENTITY,         Token VARCHAR(200),         CreateDate DATE DEFAULT NOW (),         ExpiryDate DATE,         Status BOOLEAN DEFAULT true,         User_id INT,         TokenType_Id INT,         PRIMARY KEY (Token_Id),         FOREIGN KEY (User_id) REFERENCES "User" (User_Id),         FOREIGN KEY (TokenType_Id) REFERENCES TokenType (TokenType_Id),     )
+2026-01-20 15:56:22 [ERROR] syntax error at or near ")"
+2026-01-20 15:56:34 [ INFO] Executing: CREATE TABLE     Token (         Token_Id INT GENERATED ALWAYS AS IDENTITY,         Token VARCHAR(200),         CreateDate DATE DEFAULT NOW (),         ExpiryDate DATE,         Status BOOLEAN DEFAULT true,         User_id INT,         TokenType_Id INT,         PRIMARY KEY (Token_Id),         FOREIGN KEY (User_id) REFERENCES "User" (User_Id),         FOREIGN KEY (TokenType_Id) REFERENCES TokenType (TokenType_Id)     )
+2026-01-20 15:56:34 [ INFO] Result: Completed in 10ms
+2026-01-20 15:56:34 [DEBUG] Start load foreignKey meta data...
+2026-01-20 15:56:34 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_meta
+2026-01-20 15:56:34 [DEBUG] Load foreignKey meta data success! cost: 8ms
+2026-01-20 15:56:34 [DEBUG] Closing connection 1768914485673/hyzinpost_meta
+2026-01-20 15:56:34 [DEBUG] Creating PostgreSQL connection for 1768914485673/postgres_tree
+2026-01-20 15:56:34 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_tree
+2026-01-20 16:00:54 [ INFO] Executing: CREATE TABLE     Blog (         Blog_Id INT GENERATED ALWAYS AS IDENTITY,         ImagUrl VARCHAR(400),         CreateDate DATE DEFAULT NOW (),         Status BOOLEAN DEFAULT false,         Contant TEXT,         Creator_Id INT,         ReviewBy_Id INT,         FOREIGN KEY (Creator_Id) REFERENCES "User" (User_Id),         FOREIGN KEY (ReviewBy_Id) REFERENCES "User" (User_Id),         PRIMARY KEY (Blog_Id),     )
+2026-01-20 16:00:54 [ERROR] syntax error at or near ")"
+2026-01-20 16:01:00 [ INFO] Executing: CREATE TABLE     Blog (         Blog_Id INT GENERATED ALWAYS AS IDENTITY,         ImagUrl VARCHAR(400),         CreateDate DATE DEFAULT NOW (),         Status BOOLEAN DEFAULT false,         Contant TEXT,         Creator_Id INT,         ReviewBy_Id INT,         FOREIGN KEY (Creator_Id) REFERENCES "User" (User_Id),         FOREIGN KEY (ReviewBy_Id) REFERENCES "User" (User_Id),         PRIMARY KEY (Blog_Id)     )
+2026-01-20 16:01:00 [ INFO] Result: Completed in 6ms
+2026-01-20 16:01:00 [DEBUG] Start load foreignKey meta data...
+2026-01-20 16:01:00 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_meta
+2026-01-20 16:01:00 [DEBUG] Load foreignKey meta data success! cost: 7ms
+2026-01-20 16:01:00 [DEBUG] Closing connection 1768914485673/hyzinpost_meta
+2026-01-20 16:04:28 [ INFO] Executing: CREATE TABLE     Tag (         Tag_Id INT GENERATED ALWAYS AS IDENTITY,         TageName VARCHAR(50),         PRIMARY KEY (Tag_Id)     )
+2026-01-20 16:04:28 [ INFO] Result: Completed in 6ms
+2026-01-20 16:04:49 [ INFO] Executing: CREATE TABLE     Categorie (         Categorie_Id INT GENERATED ALWAYS AS IDENTITY,         CategorieName VARCHAR(50),         PRIMARY KEY (Categorie_Id)     )
+2026-01-20 16:04:49 [ INFO] Result: Completed in 7ms
+2026-01-20 16:06:25 [ INFO] Executing: CREATE TABLE     BlogTag (         BlogTag_Id INT GENERATED ALWAYS AS IDENTITY,         Tag_id INT,         Blog_Id INT,         PRIMARY KEY (BlogTag_Id),         FOREIGN KEY (Tag_id) REFERENCES Tag (Tag_Id),         FOREIGN KEY (Blog_Id) REFERENCES Blog (Blog_Id)     )
+2026-01-20 16:06:25 [ INFO] Result: Completed in 6ms
+2026-01-20 16:06:25 [DEBUG] Start load foreignKey meta data...
+2026-01-20 16:06:25 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_meta
+2026-01-20 16:06:25 [DEBUG] Load foreignKey meta data success! cost: 9ms
+2026-01-20 16:06:25 [DEBUG] Closing connection 1768914485673/hyzinpost_meta
+2026-01-20 16:07:17 [ INFO] Executing: CREATE TABLE     BlogCategorie (         BlogCategorie_Id INT GENERATED ALWAYS AS IDENTITY,         Categorie_Id INT,         Blog_Id INT,         PRIMARY KEY (BlogCategorie_Id),         FOREIGN KEY (Categorie_Id) REFERENCES Categorie (Categorie_Id),         FOREIGN KEY (Blog_Id) REFERENCES Blog (Blog_Id)     )
+2026-01-20 16:07:17 [ INFO] Result: Completed in 45ms
+2026-01-20 16:07:17 [DEBUG] Start load foreignKey meta data...
+2026-01-20 16:07:17 [DEBUG] Creating PostgreSQL connection for 1768914485673/hyzinpost_meta
+2026-01-20 16:07:17 [DEBUG] Load foreignKey meta data success! cost: 8ms
+2026-01-20 16:07:17 [DEBUG] Closing connection 1768914485673/hyzinpost_meta

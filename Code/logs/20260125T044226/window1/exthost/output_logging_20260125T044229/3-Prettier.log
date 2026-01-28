@@ -1,0 +1,4 @@
+["INFO" - 4:42:30 AM] Extension Name: esbenp.prettier-vscode.
+["INFO" - 4:42:30 AM] Extension Version: 12.3.0.
+["INFO" - 4:42:31 AM] EditorConfig support is enabled, checking for .editorconfig files
+["INFO" - 4:42:31 AM] No local configuration (i.e. .prettierrc or .editorconfig) detected, will fall back to VS Code configuration

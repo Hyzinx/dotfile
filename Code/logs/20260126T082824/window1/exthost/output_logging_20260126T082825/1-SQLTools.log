@@ -1,0 +1,118 @@
+[1769408905436] INFO  (ext): SQLTools is starting
+[1769408905439] INFO  (ext): initializing language client...
+[1769408905441] INFO  (ext): Registering client for languages [{"scheme":"sqltools"},{"language":"sql","scheme":"untitled"},{"language":"sql","scheme":"file"},{"language":"sql","scheme":"sqltools"}]
+    ns: "lc"
+[1769408905447] INFO  (ext): loading plugins...
+[1769408905447] INFO  (ext): registering Formatter Plugin.
+    plugin: {
+      "name": "Formatter Plugin"
+    }
+[1769408905447] INFO  (ext): registering Connection Manager Plugin.
+    plugin: {
+      "name": "Connection Manager Plugin"
+    }
+[1769408905448] INFO  (ext): registering CodeLens Plugin.
+    plugin: {
+      "name": "CodeLens Plugin",
+      "registeredLanguages": []
+    }
+[1769408905449] INFO  (ext): registering Dependency Manager Plugin.
+    plugin: {
+      "name": "Dependency Manager Plugin",
+      "installingDrivers": []
+    }
+[1769408905451] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769408905451] INFO  (ext): registering History Manager Plugin.
+    plugin: {
+      "name": "History Manager Plugin"
+    }
+[1769408905451] INFO  (ext): registering Bookmarks Manager Plugin.
+    plugin: {
+      "name": "Bookmarks Manager Plugin"
+    }
+[1769408905452] INFO  (ext): registering Authentication Provider Plugin.
+    plugin: {
+      "name": "Authentication Provider Plugin",
+      "isRegistered": false
+    }
+[1769408905452] INFO  (ext): registering Object Drop-in Provider (plugin).
+    plugin: {
+      "type": "plugin",
+      "name": "Object Drop-in Provider",
+      "isRegistered": false
+    }
+[1769408905452] INFO  (ext): SQLTools activation completed. 16.13732 ms
+[1769408905453] INFO  (ext): Formatter Plugin registered!
+[1769408905453] INFO  (ext): CodeLens Plugin registered!
+[1769408905453] INFO  (ext): Dependency Manager Plugin registered!
+[1769408905453] INFO  (ext): Connection Manager Plugin registered!
+[1769408905453] INFO  (ext): History Manager Plugin registered!
+[1769408905453] INFO  (ext): Bookmarks Manager Plugin registered!
+[1769408905453] INFO  (ext): Authentication Provider Plugin registered!
+[1769408905453] INFO  (ext): Object Drop-in Provider (plugin) registered!
+[1769408905550] INFO  (ext): registering PostgreSQL/Cockroach Plugin (driver).
+    plugin: {
+      "extensionId": "mtxr.sqltools-driver-pg",
+      "name": "PostgreSQL/Cockroach Plugin",
+      "type": "driver"
+    }
+[1769408905612] INFO  (ls): SQLTools Server started!
+===============================
+Using node runtime?: no
+ExecPath: /opt/visual-studio-code/code 
+===============================
+[1769408905619] INFO  (ext): LanguageClient ready
+    ns: "lc"
+[1769408905618] INFO  (ls): Initialized with node version:v22.21.1
+[1769408905621] INFO  (ls): REQUEST RECEIVED => ls/RegisterPlugin
+[1769408905621] INFO  (ls): request to register plugin: "/home/hyzin/.vscode/extensions/mtxr.sqltools-driver-pg-0.5.7/out/ls/plugin.js"
+[1769408905678] INFO  (ls): Driver postgresql registered!
+    place: "driver-map"
+    ns: "ls-context"
+[1769408905679] INFO  (ls): Driver aws redshift registered!
+    place: "driver-map"
+    ns: "ls-context"
+[1769408905679] INFO  (ls): Driver cockroachdb registered!
+    place: "driver-map"
+    ns: "ls-context"
+[1769408905679] INFO  (ext): PostgreSQL/Cockroach Plugin (driver) registered!
+[1769408906679] INFO  (ext): EXECUTING COMMAND => sqltools.refreshTree
+[1769408906680] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769408907451] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769408909842] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769408915276] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769409946638] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769409991159] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769410241739] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769410243249] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769410574859] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769410575512] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769410960953] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769411013187] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769411013362] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769411014038] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769411014220] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769411014551] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769411264665] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769411811058] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"
+[1769411811239] INFO  (ext): Connection explorer changed. Will be updated.
+    ns: "conn-man:explorer"

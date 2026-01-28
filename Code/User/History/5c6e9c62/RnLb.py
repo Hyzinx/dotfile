@@ -1,0 +1,52 @@
+import math
+
+
+class CodeB:
+    theMainPassword = "s3cr3t"
+
+    def __init__(self):
+        pass
+
+    def LoginToSystemUsingPassword(self, password) -> bool:
+        if password == self.theMainPassword:
+            return True
+        return False
+
+    def ReturnAllNumberExceptDivisibleBy4(self, start, end) -> list[int]:
+        listNumber: list[int] = []
+        for i in range(start, end, 1):
+            if i % 4 != 0:
+                listNumber.append(i)
+        return listNumber
+
+    def GetAllPinCode4Digit(self) -> list[str]:
+        listPinCode: list[str] = []
+        for i in range(10):
+            for j in range(10):
+                for k in range(10):
+                    for l in range(10):
+                        listPinCode.append(str(f"{i}{j}{k}{l}"))
+        return listPinCode
+
+    def IsYearLeapYear(self, year) -> bool:
+        if (year % 4 == 0 or year % 100 != 0) and year % 400 == 0:
+            return True
+        else:
+            return False
+
+    def IsPrimeNumber(self, num) -> bool:
+        for j in range(2, math.ceil(num/2), 1):
+            if num % j == 0:
+                return False
+        return True
+    def LoginSimulationFaidAfter3Tries(self):
+        numberTries=3
+        conter=0
+        password=input()
+        while conter<=numberTries:
+            result=self.LoginToSystemUsingPassword(password)
+            if result== False:
+                conter+=1
+            else:
+                return True
+                

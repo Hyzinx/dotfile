@@ -1,0 +1,4 @@
+theme ="Gruvbox Dark Hard"
+background-opacity = 0.95
+background-blur = 10
+shell-integration-features = ssh-terminfo,ssh-env

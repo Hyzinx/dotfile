@@ -1,0 +1,6 @@
+2026-01-25 04:42:28.604 [info] Started local extension host with pid 9435.
+2026-01-25 04:42:28.979 [info] MCP Registry configured: https://api.mcp.github.com
+2026-01-25 04:42:29.157 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-01-25 04:42:29.376 [error] [sidthesloth.html5-boilerplate]: Unknown language in `contributes.html5-boilerplate.language`. Provided value: njk
+2026-01-25 04:42:29.376 [error] [sidthesloth.html5-boilerplate]: Unknown language in `contributes.html5-boilerplate.language`. Provided value: django-html
+2026-01-25 04:42:32.393 [info] [perf] Render performance baseline is 20ms
